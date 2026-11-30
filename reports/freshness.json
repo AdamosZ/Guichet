@@ -2,151 +2,214 @@
   "checked": 192,
   "changed": [
     {
-      "doc_id": "F12006",
-      "title": "Aide personnalisée au logement (APL)",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12006",
-      "verified_before": "01 juillet 2026",
-      "verified_now": "01 juillet 2026",
+      "doc_id": "F16507",
+      "title": "Un proche est décédé",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507",
+      "verified_before": "01 octobre 2026",
+      "verified_now": "01 octobre 2026",
       "sample_diff": [
-        "-Les aides au logement pour les personnes âgées en Ehpad",
-        "+Les aides au logement en Ehpad"
+        "-5000 €",
+        "+5 965 €"
       ]
     },
     {
-      "doc_id": "F1280",
-      "title": "Allocation de logement sociale (ALS)",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1280",
-      "verified_before": "01 juillet 2026",
-      "verified_now": "01 juillet 2026",
+      "doc_id": "F2209",
+      "title": "Carte de séjour \"vie privée et familiale\" d'un étranger en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2209",
+      "verified_before": "06 novembre 2026",
+      "verified_now": "06 novembre 2026",
       "sample_diff": [
-        "-Les aides au logement pour les personnes âgées en Ehpad",
-        "+Les aides au logement en Ehpad"
+        "-Si la préfecture n'a pas répondu au bout de 90 jours à compter du dépôt d'une demande complète, il s'agit d'un refus implicite.",
+        "-Vous pouvez alors former dans un délai de 2 mois à compter de ce refus :",
+        "-Un",
+        "-recours administratif",
+        "+Si la préfecture n'a pas répondu au bout de",
+        "+90 jours à compter de la réception d'un dossier complet"
       ]
     },
     {
-      "doc_id": "F13519",
-      "title": "Un étudiant européen peut-il travailler en France ?",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13519",
-      "verified_before": "09 septembre 2022",
-      "verified_now": "18 novembre 2026",
+      "doc_id": "F2215",
+      "title": "Certificat de résidence d'1 an pour Algérien",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2215",
+      "verified_before": "01 août 2026",
+      "verified_now": "01 août 2026",
       "sample_diff": [
-        "-Vous devez occuper votre emploi à titre accessoire (c'est-à-dire en complément de vos études).",
-        "-Vous pouvez travailler 964 heures maximum par an, soit",
-        "+Vous devez occuper votre emploi",
-        "+à titre accessoire",
-        "+(c'est-à-dire en complément de vos études).",
-        "+Vous pouvez travailler"
+        "-Si l'administration n'a pas répondu dans un délai de 4 mois, votre demande de certificat de résidence est refusé.",
+        "+Si l'administration n'a pas répondu dans un délai de 90 jours à compter du dépôt d'un dossier complet, éventuellement prolongé de 30 jours du fait de la complexité de votre dossier, votre demande de certificat de résidence est refusé.",
+        "-Si l'administration n'a pas répondu dans un délai de 4 mois, votre demande de certificat de résidence est refusé.",
+        "+Si l'administration n'a pas répondu dans un délai de 90 jours à compter du dépôt d'un dossier complet, éventuellement prolongé de 30 jours du fait de la complexité de votre dossier, votre demande de certificat de résidence est refusé.",
+        "-Si l'administration n'a pas répondu dans un délai de 4 mois, votre demande de certificat de résidence est refusé.",
+        "+Si l'administration n'a pas répondu dans un délai de 90 jours à compter du dépôt d'un dossier complet, éventuellement prolongé de 30 jours du fait de la complexité de votre dossier, votre demande de certificat de résidence est refusé."
       ]
     },
     {
-      "doc_id": "F200",
-      "title": "Déroulement d'une hospitalisation et prise en charge par l'Assurance maladie",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200",
-      "verified_before": "01 mars 2026",
-      "verified_now": "01 mars 2026",
+      "doc_id": "F2231",
+      "title": "Étudiant étranger en France : visa de long séjour ou titre de séjour",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
+      "verified_before": "01 août 2026",
+      "verified_now": "01 août 2026",
       "sample_diff": [
-        "-Si vous en bénéficiez, il faudra également le justificatif des droits à",
-        "+Si vous en bénéficiez, il faudra également le justificatif des droits :",
-        "+À",
-        "-ou à la",
-        "+Ou à la",
-        "-Si vous êtes un étranger en situation irrégulière et si vous ne pouvez fournir aucun de ces justificatifs, votre caisse d'Assurance maladie peut établir, sous certaines conditions, une attestation d'admission en urgence à"
+        "+La démarche varie selon que le refus vous a été",
+        "+notifié",
+        "+ou résulte d'une absence de réponse à votre demande.",
+        "-:",
+        "-Un",
+        "-recours administratif"
       ]
     },
     {
-      "doc_id": "F358",
-      "title": "Impôt sur le revenu - Déclaration de revenus annuelle",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F358",
-      "verified_before": "05 juin 2026",
-      "verified_now": "20 novembre 2026",
+      "doc_id": "F18910",
+      "title": "Mise à jour du livret de famille à la suite d'un changement d'état civil (naissance, divorce, etc.)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18910",
+      "verified_before": "06 novembre 2026",
+      "verified_now": "23 novembre 2026",
       "sample_diff": [
-        "-Vous devez",
-        "-compléter ou modifier",
-        "-les éléments concernés de votre déclaration en ligne.",
-        "-La déclaration en ligne est obligatoire si vous êtes équipé d'un accès à internet.",
-        "+La déclaration en ligne est",
-        "+obligatoire"
+        "-Le décès d'un époux, d'un parent ou d'un enfant mineur doit être inscrit sur le livret de famille.",
+        "+Le décès d'un époux, d'un parent ou d'un enfant (qu'il soit majeur ou mineur) doit être inscrit sur le livret de famille.",
+        "+Décret n° 2022-290 du 1er mars 2022 portant application de certaines dispositions de la loi n° 2021-1017 du 2 août 2021 relative à la bioéthique et modifiant diverses dispositions relatives à l'état civil",
+        "+Arrêté du 3 mai 2022 modifiant l'arrêté du 1er juin 2006 fixant le modèle de livret de famille"
       ]
     },
     {
-      "doc_id": "F725",
-      "title": "Séjour à l'hôpital",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F725",
-      "verified_before": "26 novembre 2025",
-      "verified_now": "20 novembre 2026",
+      "doc_id": "F302",
+      "title": "Carte de séjour temporaire \"visiteur\" d'un étranger en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302",
+      "verified_before": "01 juin 2026",
+      "verified_now": "01 juin 2026",
       "sample_diff": [
-        "+Les règles varient selon la situation :",
-        "-Si vous en bénéficiez, il faudra également le justificatif des droits à",
-        "+Si vous en bénéficiez, il faudra également le justificatif des droits :",
-        "+À",
-        "-ou à la",
-        "+Ou à la"
+        "+La démarche varie selon que le refus vous a été notifié ou résulte d'une absence de réponse à votre demande.",
+        "-Si la préfecture n'a pas répondu",
+        "-au bout de 4 mois,",
+        "-il s'agit d'un refus implicite.",
+        "-Vous pouvez alors former dans un délai de",
+        "-2 mois à compter de ce refus"
+      ]
+    },
+    {
+      "doc_id": "F33952",
+      "title": "Étranger en France : carte de séjour pluriannuelle - salarié détaché ICT",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33952",
+      "verified_before": "01 juin 2026",
+      "verified_now": "01 juin 2026",
+      "sample_diff": [
+        "+La démarche varie selon que le refus vous a été",
+        "+notifié",
+        "+ou résulte d'une absence de réponse à votre demande.",
+        "-Vous pouvez alors former dans un délai de 2 mois à compter de ce refus :",
+        "-Un recours administratif",
+        "+Vous pouvez alors former dans un délai de 2 mois à compter de ce refus les recours suivants :"
       ]
     }
   ],
   "missing": [],
   "affected_items": [
     {
-      "item_id": "trav-001",
+      "item_id": "sej-106",
       "pages": [
-        "F13519"
+        "F2231"
       ],
-      "question_en": "How many hours per year can an EU student work in France?"
-    },
-    {
-      "item_id": "arg-108",
-      "pages": [
-        "F358"
-      ],
-      "question_en": "I'm an international student with no taxable income but I need an avis d'impôt for paperwork. How do I get one?"
+      "question_en": "The prefecture still hasn't answered my student permit renewal. When does the silence count as a refusal, and what can I do then?"
     }
   ],
-  "checked_at": "2026-11-23 18:14 UTC",
+  "checked_at": "2026-11-30 19:18 UTC",
   "auto": {
     "cleared": [
       {
-        "item_id": "log-110",
+        "item_id": "sej-105",
         "pages": [
-          "F12006",
-          "F1280"
+          "F2231"
         ],
-        "question_en": "I'm a non-EU student on a student titre de séjour doing an alternance (work-study). Can I get APL?",
+        "question_en": "What happens if I submit my student residence permit renewal late?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-108",
+        "pages": [
+          "F2231"
+        ],
+        "question_en": "If I repeat a year at uni, can that block the renewal of my student titre de séjour?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-110",
+        "pages": [
+          "F302"
+        ],
+        "question_en": "How long is a 'visiteur' carte de séjour valid for, and can I keep renewing it?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-107",
+        "pages": [
+          "F2231"
+        ],
+        "question_en": "I'm in France on a tourist visa. Can I switch to a student residence permit here, without going home to get a student visa?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-108",
+        "pages": [
+          "F302"
+        ],
+        "question_en": "On a long-stay visitor visa, am I allowed to earn money from an activity in France, say as an auto-entrepreneur?",
+        "reasons": []
+      },
+      {
+        "item_id": "etu-102",
+        "pages": [
+          "F2231"
+        ],
+        "question_en": "If I switch to a different degree programme, could I lose my student residence permit?",
+        "reasons": []
+      },
+      {
+        "item_id": "etu-104",
+        "pages": [
+          "F2231"
+        ],
+        "question_en": "I'm in France without a residence permit. Can I enrol at university and apply for a student residence permit from inside France?",
+        "reasons": []
+      },
+      {
+        "item_id": "etu-105",
+        "pages": [
+          "F2231"
+        ],
+        "question_en": "I applied online to renew my student titre de séjour — do I get any proof of the application while I wait?",
+        "reasons": []
+      },
+      {
+        "item_id": "etu-106",
+        "pages": [
+          "F2231"
+        ],
+        "question_en": "What do I need to meet to renew my residence permit and stay on student status?",
         "reasons": []
       }
     ],
     "flagged": [
       {
-        "item_id": "trav-001",
+        "item_id": "sej-106",
         "pages": [
-          "F13519"
+          "F2231"
         ],
-        "question_en": "How many hours per year can an EU student work in France?",
+        "question_en": "The prefecture still hasn't answered my student permit renewal. When does the silence count as a refusal, and what can I do then?",
         "reasons": [
-          "F13519 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "arg-108",
-        "pages": [
-          "F358"
-        ],
-        "question_en": "I'm an international student with no taxable income but I need an avis d'impôt for paperwork. How do I get one?",
-        "reasons": [
-          "F358 re-dated (official update)"
+          "F2231: 1 of 2 evidence quotes no longer on the page"
         ]
       }
     ],
     "eval_before": {
-      "en hit@1": 0.493,
-      "en recall@5": 0.736,
-      "fr hit@1": 0.478,
-      "fr recall@5": 0.79
-    },
-    "eval_after": {
       "en hit@1": 0.507,
       "en recall@5": 0.743,
       "fr hit@1": 0.493,
       "fr recall@5": 0.799
+    },
+    "eval_after": {
+      "en hit@1": 0.5,
+      "en recall@5": 0.754,
+      "fr hit@1": 0.515,
+      "fr recall@5": 0.811
     }
   }
 }
