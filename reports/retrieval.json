@@ -6,45 +6,45 @@
   },
   "bm25": {
     "overall": {
-      "recall@1": 0.3282828282828283,
-      "hit@1": 0.38636363636363635,
-      "recall@3": 0.5435606060606061,
-      "hit@3": 0.6060606060606061,
-      "recall@5": 0.5890151515151515,
-      "hit@5": 0.6515151515151515,
-      "recall@10": 0.6003787878787878,
-      "hit@10": 0.6590909090909091,
-      "mrr": 0.4916666666666667,
-      "ndcg@10": 0.4974072203319499
+      "recall@1": 0.32532051282051283,
+      "hit@1": 0.38461538461538464,
+      "recall@3": 0.5504807692307693,
+      "hit@3": 0.625,
+      "recall@5": 0.5793269230769231,
+      "hit@5": 0.6538461538461539,
+      "recall@10": 0.5841346153846154,
+      "hit@10": 0.6538461538461539,
+      "mrr": 0.4891025641025641,
+      "ndcg@10": 0.48627095071672277
     },
     "by_language": {
       "en": {
-        "recall@1": 0.1856060606060606,
-        "hit@1": 0.22727272727272727,
-        "recall@3": 0.3143939393939394,
-        "hit@3": 0.36363636363636365,
-        "recall@5": 0.3522727272727273,
-        "hit@5": 0.4090909090909091,
-        "recall@10": 0.36742424242424243,
-        "hit@10": 0.42424242424242425,
-        "mrr": 0.30025252525252527,
-        "ndcg@10": 0.29209774727720395
+        "recall@1": 0.21634615384615385,
+        "hit@1": 0.2692307692307692,
+        "recall@3": 0.34134615384615385,
+        "hit@3": 0.40384615384615385,
+        "recall@5": 0.3605769230769231,
+        "hit@5": 0.4230769230769231,
+        "recall@10": 0.3605769230769231,
+        "hit@10": 0.4230769230769231,
+        "mrr": 0.3275641025641026,
+        "ndcg@10": 0.30535642197434487
       },
       "fr": {
-        "recall@1": 0.47095959595959597,
-        "hit@1": 0.5454545454545454,
-        "recall@3": 0.7727272727272727,
-        "hit@3": 0.8484848484848485,
-        "recall@5": 0.8257575757575758,
-        "hit@5": 0.8939393939393939,
-        "recall@10": 0.8333333333333334,
-        "hit@10": 0.8939393939393939,
-        "mrr": 0.6830808080808081,
-        "ndcg@10": 0.7027166933866958
+        "recall@1": 0.43429487179487175,
+        "hit@1": 0.5,
+        "recall@3": 0.7596153846153846,
+        "hit@3": 0.8461538461538461,
+        "recall@5": 0.7980769230769231,
+        "hit@5": 0.8846153846153846,
+        "recall@10": 0.8076923076923077,
+        "hit@10": 0.8846153846153846,
+        "mrr": 0.6506410256410257,
+        "ndcg@10": 0.6671854794591006
       }
     },
-    "n_queries": 152,
-    "n_missed_at_5": 46,
+    "n_queries": 124,
+    "n_missed_at_5": 36,
     "misses": [
       {
         "item_id": "sej-102",
@@ -56,9 +56,9 @@
         "got": [
           "F2214",
           "F2213",
-          "F34441",
           "F13842",
-          "F15763"
+          "F15763",
+          "F34441"
         ]
       },
       {
@@ -72,9 +72,9 @@
         "got": [
           "F39",
           "F1764",
-          "F16922",
+          "F2215",
           "F17312",
-          "F15898"
+          "F16922"
         ]
       },
       {
@@ -107,19 +107,6 @@
         ]
       },
       {
-        "item_id": "sej-105",
-        "language": "en",
-        "query": "What happens if I submit my student residence permit renewal late?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1383",
-          "F752",
-          "F2215"
-        ]
-      },
-      {
         "item_id": "sej-109",
         "language": "en",
         "query": "I was let go during my trial period. Can my 'salarié' residence permit be taken away because I'm now unemployed?",
@@ -146,7 +133,7 @@
           "F17359",
           "F35032",
           "F302",
-          "F2209"
+          "F17336"
         ]
       },
       {
@@ -157,11 +144,11 @@
           "F15763"
         ],
         "got": [
+          "F2215",
           "F13842",
           "F358",
           "F42",
-          "F2215",
-          "F3100"
+          "F2728"
         ]
       },
       {
@@ -207,35 +194,6 @@
           "F12136",
           "F1459",
           "F1757"
-        ]
-      },
-      {
-        "item_id": "visa-107",
-        "language": "en",
-        "query": "I'm in France on a tourist visa. Can I switch to a student residence permit here, without going home to get a student visa?",
-        "gold": [
-          "F16189",
-          "F2231"
-        ],
-        "got": [
-          "F16162",
-          "F1764",
-          "F16922",
-          "F17312",
-          "F2215"
-        ]
-      },
-      {
-        "item_id": "visa-108",
-        "language": "en",
-        "query": "On a long-stay visitor visa, am I allowed to earn money from an activity in France, say as an auto-entrepreneur?",
-        "gold": [
-          "F16162",
-          "F302"
-        ],
-        "got": [
-          "F2890",
-          "F2713"
         ]
       },
       {
@@ -292,94 +250,6 @@
         ]
       },
       {
-        "item_id": "trav-111",
-        "language": "en",
-        "query": "For the post-graduation job-seeking / business-creation permit, do I apply for a residence card or a VLS-TS, and when?",
-        "gold": [
-          "F17319"
-        ],
-        "got": [
-          "F2231",
-          "F1764",
-          "F15898",
-          "F2728",
-          "F16162"
-        ]
-      },
-      {
-        "item_id": "etu-102",
-        "language": "en",
-        "query": "If I switch to a different degree programme, could I lose my student residence permit?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F16922",
-          "F2728",
-          "F35799",
-          "F2215",
-          "F13213"
-        ]
-      },
-      {
-        "item_id": "etu-104",
-        "language": "en",
-        "query": "I'm in France without a residence permit. Can I enrol at university and apply for a student residence permit from inside France?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F36401",
-          "F752",
-          "F2213",
-          "F31442",
-          "F2215"
-        ]
-      },
-      {
-        "item_id": "etu-105",
-        "language": "en",
-        "query": "I applied online to renew my student titre de séjour — do I get any proof of the application while I wait?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F16162",
-          "F3100",
-          "F2728",
-          "F358",
-          "F17319"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "language": "fr",
-        "query": "Quelles conditions faut-il remplir pour renouveler son titre de séjour en gardant le statut étudiant ?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F35799",
-          "F35795",
-          "F1459",
-          "F11167",
-          "F1375"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "language": "en",
-        "query": "What do I need to meet to renew my residence permit and stay on student status?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1383",
-          "F752",
-          "F2215"
-        ]
-      },
-      {
         "item_id": "etu-107",
         "language": "en",
         "query": "If I graduate from a French university, does that shorten how long I have to live in France before applying for citizenship?",
@@ -390,8 +260,7 @@
           "F2231",
           "F17312",
           "F16922",
-          "F17319",
-          "F15898"
+          "F17319"
         ]
       },
       {
@@ -422,7 +291,7 @@
           "F2208",
           "F2209",
           "F1764",
-          "F2231"
+          "F17319"
         ]
       },
       {
@@ -452,7 +321,7 @@
           "F33307",
           "F2213",
           "F15898",
-          "F34746"
+          "F34777"
         ]
       },
       {
@@ -487,22 +356,6 @@
         ]
       },
       {
-        "item_id": "arg-102",
-        "language": "en",
-        "query": "Banks keep turning me down for an account. Is there an official way to force a bank to open one for me?",
-        "gold": [
-          "F2413",
-          "F2417"
-        ],
-        "got": [
-          "F2209",
-          "F2208",
-          "F1213",
-          "F15898",
-          "F2190"
-        ]
-      },
-      {
         "item_id": "arg-103",
         "language": "en",
         "query": "I'm a student with a part-time job. Is my salary taxed, and do I have to declare it?",
@@ -513,7 +366,7 @@
           "F16507",
           "F369",
           "F16225",
-          "F163",
+          "F2213",
           "F1383"
         ]
       },
@@ -659,8 +512,8 @@
           "F1460"
         ],
         "got": [
-          "F2863",
           "F17319",
+          "F2863",
           "F2231"
         ]
       },
@@ -700,8 +553,8 @@
         ],
         "got": [
           "F2863",
-          "F33952",
           "F16225",
+          "F33952",
           "F19315"
         ]
       },
@@ -715,52 +568,52 @@
         "got": [
           "F2863",
           "F33952",
-          "F22118"
+          "F17319"
         ]
       }
     ]
   },
   "bm25-trans": {
     "overall": {
-      "recall@1": 0.41035353535353536,
-      "hit@1": 0.48484848484848486,
-      "recall@3": 0.6856060606060606,
-      "hit@3": 0.7424242424242424,
-      "recall@5": 0.7462121212121212,
-      "hit@5": 0.8106060606060606,
-      "recall@10": 0.7613636363636364,
-      "hit@10": 0.8181818181818182,
-      "mrr": 0.610290404040404,
-      "ndcg@10": 0.632685547062422
+      "recall@1": 0.391025641025641,
+      "hit@1": 0.46153846153846156,
+      "recall@3": 0.6826923076923077,
+      "hit@3": 0.75,
+      "recall@5": 0.7307692307692307,
+      "hit@5": 0.8076923076923077,
+      "recall@10": 0.7548076923076923,
+      "hit@10": 0.8269230769230769,
+      "mrr": 0.5963942307692307,
+      "ndcg@10": 0.6153015196527405
     },
     "by_language": {
       "en": {
-        "recall@1": 0.34974747474747475,
-        "hit@1": 0.42424242424242425,
-        "recall@3": 0.5984848484848485,
-        "hit@3": 0.6363636363636364,
-        "recall@5": 0.6666666666666666,
-        "hit@5": 0.7272727272727273,
-        "recall@10": 0.6893939393939394,
-        "hit@10": 0.7424242424242424,
-        "mrr": 0.5375,
-        "ndcg@10": 0.5626544007381483
+        "recall@1": 0.34775641025641024,
+        "hit@1": 0.4230769230769231,
+        "recall@3": 0.6057692307692307,
+        "hit@3": 0.6538461538461539,
+        "recall@5": 0.6634615384615384,
+        "hit@5": 0.7307692307692307,
+        "recall@10": 0.7019230769230769,
+        "hit@10": 0.7692307692307693,
+        "mrr": 0.5421474358974359,
+        "ndcg@10": 0.5634175598463804
       },
       "fr": {
-        "recall@1": 0.47095959595959597,
-        "hit@1": 0.5454545454545454,
-        "recall@3": 0.7727272727272727,
-        "hit@3": 0.8484848484848485,
-        "recall@5": 0.8257575757575758,
-        "hit@5": 0.8939393939393939,
-        "recall@10": 0.8333333333333334,
-        "hit@10": 0.8939393939393939,
-        "mrr": 0.6830808080808081,
-        "ndcg@10": 0.7027166933866958
+        "recall@1": 0.43429487179487175,
+        "hit@1": 0.5,
+        "recall@3": 0.7596153846153846,
+        "hit@3": 0.8461538461538461,
+        "recall@5": 0.7980769230769231,
+        "hit@5": 0.8846153846153846,
+        "recall@10": 0.8076923076923077,
+        "hit@10": 0.8846153846153846,
+        "mrr": 0.6506410256410257,
+        "ndcg@10": 0.6671854794591006
       }
     },
-    "n_queries": 152,
-    "n_missed_at_5": 25,
+    "n_queries": 124,
+    "n_missed_at_5": 20,
     "misses": [
       {
         "item_id": "sej-103",
@@ -773,8 +626,8 @@
         "got": [
           "F36401",
           "F265",
-          "F16507",
           "F18910",
+          "F16507",
           "F33307"
         ]
       },
@@ -808,21 +661,6 @@
         ]
       },
       {
-        "item_id": "sej-105",
-        "language": "en",
-        "query": "What happens if I submit my student residence permit renewal late?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1460",
-          "F1459",
-          "F1757",
-          "F31269",
-          "F1168"
-        ]
-      },
-      {
         "item_id": "sej-109",
         "language": "en",
         "query": "I was let go during my trial period. Can my 'salarié' residence permit be taken away because I'm now unemployed?",
@@ -849,7 +687,7 @@
           "F17359",
           "F35032",
           "F302",
-          "F2209"
+          "F17336"
         ]
       },
       {
@@ -863,8 +701,8 @@
           "F2733",
           "F17359",
           "F35032",
-          "F17336",
-          "F1460"
+          "F35795",
+          "F17336"
         ]
       },
       {
@@ -939,8 +777,7 @@
         "got": [
           "F2209",
           "F2728",
-          "F1764",
-          "F2215"
+          "F1764"
         ]
       },
       {
@@ -958,77 +795,6 @@
         ]
       },
       {
-        "item_id": "etu-102",
-        "language": "en",
-        "query": "If I switch to a different degree programme, could I lose my student residence permit?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1459",
-          "F35799",
-          "F1460",
-          "F17319",
-          "F1757"
-        ]
-      },
-      {
-        "item_id": "etu-104",
-        "language": "en",
-        "query": "I'm in France without a residence permit. Can I enrol at university and apply for a student residence permit from inside France?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1459",
-          "F1460",
-          "F1757",
-          "F14128"
-        ]
-      },
-      {
-        "item_id": "etu-105",
-        "language": "en",
-        "query": "I applied online to renew my student titre de séjour — do I get any proof of the application while I wait?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F17556",
-          "F14128",
-          "F33307",
-          "F22116"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "language": "fr",
-        "query": "Quelles conditions faut-il remplir pour renouveler son titre de séjour en gardant le statut étudiant ?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F35799",
-          "F35795",
-          "F1459",
-          "F11167",
-          "F1375"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "language": "en",
-        "query": "What do I need to meet to renew my residence permit and stay on student status?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1757",
-          "F1460",
-          "F1459"
-        ]
-      },
-      {
         "item_id": "etu-107",
         "language": "en",
         "query": "If I graduate from a French university, does that shorten how long I have to live in France before applying for citizenship?",
@@ -1043,6 +809,21 @@
         ]
       },
       {
+        "item_id": "log-108",
+        "language": "en",
+        "query": "When renting in France, what documents is a landlord actually allowed to ask for in my rental 'dossier'?",
+        "gold": [
+          "F1169"
+        ],
+        "got": [
+          "F34745",
+          "F1165",
+          "F31267",
+          "F2215",
+          "F16507"
+        ]
+      },
+      {
         "item_id": "arg-106",
         "language": "en",
         "query": "If I give up my flat and spend a few months abroad while still being paid by my French employer, do I stay a French tax resident?",
@@ -1053,8 +834,8 @@
         "got": [
           "F2208",
           "F17556",
-          "F2728",
           "F14128",
+          "F17048",
           "F16507"
         ]
       },
@@ -1135,45 +916,45 @@
   },
   "dense": {
     "overall": {
-      "recall@1": 0.27588383838383834,
-      "hit@1": 0.3333333333333333,
-      "recall@3": 0.5782828282828283,
-      "hit@3": 0.6590909090909091,
-      "recall@5": 0.6590909090909091,
-      "hit@5": 0.7196969696969697,
-      "recall@10": 0.678030303030303,
-      "hit@10": 0.7424242424242424,
-      "mrr": 0.49906204906204904,
-      "ndcg@10": 0.5197034850464368
+      "recall@1": 0.2732371794871795,
+      "hit@1": 0.3269230769230769,
+      "recall@3": 0.5897435897435898,
+      "hit@3": 0.6730769230769231,
+      "recall@5": 0.6682692307692307,
+      "hit@5": 0.7307692307692307,
+      "recall@10": 0.6923076923076923,
+      "hit@10": 0.7596153846153846,
+      "mrr": 0.502014652014652,
+      "ndcg@10": 0.5250915378509539
     },
     "by_language": {
       "en": {
-        "recall@1": 0.22853535353535354,
-        "hit@1": 0.2878787878787879,
-        "recall@3": 0.5669191919191919,
-        "hit@3": 0.6515151515151515,
-        "recall@5": 0.6477272727272727,
-        "hit@5": 0.7121212121212122,
-        "recall@10": 0.6704545454545454,
-        "hit@10": 0.7424242424242424,
-        "mrr": 0.4714646464646465,
-        "ndcg@10": 0.4959760387845637
+        "recall@1": 0.21314102564102566,
+        "hit@1": 0.2692307692307692,
+        "recall@3": 0.5849358974358975,
+        "hit@3": 0.6730769230769231,
+        "recall@5": 0.6586538461538461,
+        "hit@5": 0.7307692307692307,
+        "recall@10": 0.6875,
+        "hit@10": 0.7692307692307693,
+        "mrr": 0.47275641025641024,
+        "ndcg@10": 0.49960458242703665
       },
       "fr": {
-        "recall@1": 0.3232323232323232,
-        "hit@1": 0.3787878787878788,
-        "recall@3": 0.5896464646464646,
-        "hit@3": 0.6666666666666666,
-        "recall@5": 0.6704545454545454,
-        "hit@5": 0.7272727272727273,
-        "recall@10": 0.6856060606060606,
-        "hit@10": 0.7424242424242424,
-        "mrr": 0.5266594516594516,
-        "ndcg@10": 0.54343093130831
+        "recall@1": 0.3333333333333333,
+        "hit@1": 0.38461538461538464,
+        "recall@3": 0.594551282051282,
+        "hit@3": 0.6730769230769231,
+        "recall@5": 0.6778846153846154,
+        "hit@5": 0.7307692307692307,
+        "recall@10": 0.6971153846153846,
+        "hit@10": 0.75,
+        "mrr": 0.5312728937728938,
+        "ndcg@10": 0.5505784932748712
       }
     },
-    "n_queries": 152,
-    "n_missed_at_5": 37,
+    "n_queries": 124,
+    "n_missed_at_5": 28,
     "misses": [
       {
         "item_id": "sej-102",
@@ -1206,51 +987,6 @@
         ]
       },
       {
-        "item_id": "sej-105",
-        "language": "fr",
-        "query": "Que se passe-t-il si je dépose ma demande de renouvellement de titre de séjour étudiant en retard ?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F38329",
-          "F15763",
-          "F1168",
-          "F16162",
-          "F35795"
-        ]
-      },
-      {
-        "item_id": "sej-105",
-        "language": "en",
-        "query": "What happens if I submit my student residence permit renewal late?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F2215",
-          "F15763",
-          "F2257",
-          "F16507",
-          "F31267"
-        ]
-      },
-      {
-        "item_id": "sej-108",
-        "language": "fr",
-        "query": "Est-ce que redoubler une année peut empêcher le renouvellement de mon titre de séjour étudiant ?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F15763",
-          "F2385",
-          "F35799",
-          "F22116",
-          "F35795"
-        ]
-      },
-      {
         "item_id": "sej-114",
         "language": "fr",
         "query": "La préfecture refuse d'enregistrer ma demande de renouvellement de titre de séjour alors que je pense remplir les conditions : quels recours ai-je ?",
@@ -1260,9 +996,9 @@
         "got": [
           "F15813",
           "F15763",
-          "F2215",
           "F22116",
-          "F35795"
+          "F38329",
+          "F35792"
         ]
       },
       {
@@ -1274,10 +1010,10 @@
         ],
         "got": [
           "F15813",
-          "F2215",
           "F22116",
-          "F35795",
-          "F17359"
+          "F17359",
+          "F2215",
+          "F2257"
         ]
       },
       {
@@ -1306,42 +1042,10 @@
         ],
         "got": [
           "F2231",
+          "F16922",
           "F21516",
           "F2209",
-          "F302",
-          "F2208"
-        ]
-      },
-      {
-        "item_id": "visa-108",
-        "language": "fr",
-        "query": "Avec un visa long séjour visiteur, est-ce que j'ai le droit de gagner de l'argent par une activité en France, par exemple en auto-entrepreneur ?",
-        "gold": [
-          "F16162",
           "F302"
-        ],
-        "got": [
-          "F2231",
-          "F35795",
-          "F2215",
-          "F15898",
-          "F2651"
-        ]
-      },
-      {
-        "item_id": "visa-108",
-        "language": "en",
-        "query": "On a long-stay visitor visa, am I allowed to earn money from an activity in France, say as an auto-entrepreneur?",
-        "gold": [
-          "F16162",
-          "F302"
-        ],
-        "got": [
-          "F35795",
-          "F2231",
-          "F15898",
-          "F2728",
-          "F2215"
         ]
       },
       {
@@ -1355,8 +1059,8 @@
           "F35799",
           "F19315",
           "F2209",
-          "F35795",
-          "F2208"
+          "F2208",
+          "F21032"
         ]
       },
       {
@@ -1368,7 +1072,8 @@
         ],
         "got": [
           "F2728",
-          "F2215"
+          "F2215",
+          "F2733"
         ]
       },
       {
@@ -1397,63 +1102,10 @@
         ],
         "got": [
           "F2728",
+          "F2215",
           "F31442",
           "F21516",
-          "F15898",
-          "F2231"
-        ]
-      },
-      {
-        "item_id": "trav-110",
-        "language": "fr",
-        "query": "J'ai fait mon master en France mais je suis reparti à l'étranger après : est-ce que je peux encore demander le titre recherche d'emploi pour revenir chercher du travail ?",
-        "gold": [
-          "F17319"
-        ],
-        "got": [
-          "F17556",
-          "F2728",
-          "F12136"
-        ]
-      },
-      {
-        "item_id": "trav-110",
-        "language": "en",
-        "query": "I finished my master's in France but have since left the country. Can I still get the post-study job-seeking / business-creation permit to come back and look for work?",
-        "gold": [
-          "F17319"
-        ],
-        "got": [
-          "F2728",
-          "F12136"
-        ]
-      },
-      {
-        "item_id": "etu-102",
-        "language": "en",
-        "query": "If I switch to a different degree programme, could I lose my student residence permit?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F2713",
-          "F33453",
-          "F2650",
-          "F1563",
-          "F42"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "language": "en",
-        "query": "What do I need to meet to renew my residence permit and stay on student status?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F35799",
-          "F33453",
-          "F2215"
+          "F15898"
         ]
       },
       {
@@ -1511,11 +1163,9 @@
           "F32131"
         ],
         "got": [
-          "F17556",
           "F16922",
-          "F2231",
-          "F21516",
-          "F15898"
+          "F17556",
+          "F2231"
         ]
       },
       {
@@ -1529,6 +1179,7 @@
         "got": [
           "F31442",
           "F2728",
+          "F2215",
           "F21516",
           "F15898"
         ]
@@ -1542,8 +1193,7 @@
         ],
         "got": [
           "F2728",
-          "F31442",
-          "F16922"
+          "F31442"
         ]
       },
       {
@@ -1600,11 +1250,11 @@
           "F265"
         ],
         "got": [
-          "F2863",
           "F16922",
+          "F2863",
+          "F2713",
           "F2231",
-          "F2215",
-          "F2713"
+          "F31037"
         ]
       },
       {
@@ -1630,11 +1280,11 @@
           "F13842"
         ],
         "got": [
-          "F2215",
           "F16507",
           "F16003",
           "F2208",
-          "F33453"
+          "F33453",
+          "F12118"
         ]
       },
       {
@@ -1678,9 +1328,9 @@
         "got": [
           "F32824",
           "F407",
-          "F34441",
-          "F21516",
-          "F15898"
+          "F302",
+          "F2215",
+          "F34441"
         ]
       },
       {
@@ -1722,52 +1372,52 @@
           "F17164",
           "F2687",
           "F17146",
-          "F16189"
+          "F302"
         ]
       }
     ]
   },
   "hybrid": {
     "overall": {
-      "recall@1": 0.3851010101010101,
-      "hit@1": 0.45454545454545453,
-      "recall@3": 0.6338383838383839,
-      "hit@3": 0.7121212121212122,
-      "recall@5": 0.7020202020202021,
-      "hit@5": 0.7803030303030303,
-      "recall@10": 0.720959595959596,
-      "hit@10": 0.7954545454545454,
-      "mrr": 0.5907828282828282,
-      "ndcg@10": 0.5969185672822591
+      "recall@1": 0.37820512820512825,
+      "hit@1": 0.4423076923076923,
+      "recall@3": 0.6266025641025641,
+      "hit@3": 0.7019230769230769,
+      "recall@5": 0.6987179487179488,
+      "hit@5": 0.7884615384615384,
+      "recall@10": 0.7131410256410257,
+      "hit@10": 0.7980769230769231,
+      "mrr": 0.5847756410256411,
+      "ndcg@10": 0.5887573210960587
     },
     "by_language": {
       "en": {
-        "recall@1": 0.32196969696969696,
-        "hit@1": 0.3939393939393939,
-        "recall@3": 0.51010101010101,
-        "hit@3": 0.6060606060606061,
-        "recall@5": 0.5934343434343434,
-        "hit@5": 0.6818181818181818,
-        "recall@10": 0.6237373737373737,
-        "hit@10": 0.7121212121212122,
-        "mrr": 0.5131313131313131,
-        "ndcg@10": 0.50526120264029
+        "recall@1": 0.3125,
+        "hit@1": 0.38461538461538464,
+        "recall@3": 0.5416666666666667,
+        "hit@3": 0.6346153846153846,
+        "recall@5": 0.608974358974359,
+        "hit@5": 0.7115384615384616,
+        "recall@10": 0.6282051282051282,
+        "hit@10": 0.7307692307692307,
+        "mrr": 0.5224358974358975,
+        "ndcg@10": 0.5096049285652413
       },
       "fr": {
-        "recall@1": 0.4482323232323232,
-        "hit@1": 0.5151515151515151,
-        "recall@3": 0.7575757575757576,
-        "hit@3": 0.8181818181818182,
-        "recall@5": 0.8106060606060606,
-        "hit@5": 0.8787878787878788,
-        "recall@10": 0.8181818181818182,
-        "hit@10": 0.8787878787878788,
-        "mrr": 0.6684343434343435,
-        "ndcg@10": 0.6885759319242283
+        "recall@1": 0.4439102564102564,
+        "hit@1": 0.5,
+        "recall@3": 0.7115384615384616,
+        "hit@3": 0.7692307692307693,
+        "recall@5": 0.7884615384615384,
+        "hit@5": 0.8653846153846154,
+        "recall@10": 0.7980769230769231,
+        "hit@10": 0.8653846153846154,
+        "mrr": 0.6471153846153845,
+        "ndcg@10": 0.6679097136268761
       }
     },
-    "n_queries": 152,
-    "n_missed_at_5": 29,
+    "n_queries": 124,
+    "n_missed_at_5": 22,
     "misses": [
       {
         "item_id": "sej-102",
@@ -1800,21 +1450,6 @@
         ]
       },
       {
-        "item_id": "sej-105",
-        "language": "en",
-        "query": "What happens if I submit my student residence permit renewal late?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F2257",
-          "F2215",
-          "F1383",
-          "F15763",
-          "F752"
-        ]
-      },
-      {
         "item_id": "sej-114",
         "language": "fr",
         "query": "La préfecture refuse d'enregistrer ma demande de renouvellement de titre de séjour alors que je pense remplir les conditions : quels recours ai-je ?",
@@ -1825,8 +1460,8 @@
           "F35792",
           "F35799",
           "F17336",
-          "F17359",
-          "F2208"
+          "F2208",
+          "F17359"
         ]
       },
       {
@@ -1837,8 +1472,8 @@
           "F31969"
         ],
         "got": [
-          "F2215",
           "F2257",
+          "F2215",
           "F17359",
           "F2208"
         ]
@@ -1852,8 +1487,8 @@
           "F21921"
         ],
         "got": [
-          "F16162",
           "F2231",
+          "F16162",
           "F2651",
           "F16146",
           "F17312"
@@ -1871,8 +1506,8 @@
           "F17312",
           "F2231",
           "F36401",
-          "F21516",
-          "F62"
+          "F16922",
+          "F21516"
         ]
       },
       {
@@ -1916,93 +1551,6 @@
           "F36401",
           "F62",
           "F358"
-        ]
-      },
-      {
-        "item_id": "trav-110",
-        "language": "fr",
-        "query": "J'ai fait mon master en France mais je suis reparti à l'étranger après : est-ce que je peux encore demander le titre recherche d'emploi pour revenir chercher du travail ?",
-        "gold": [
-          "F17319"
-        ],
-        "got": [
-          "F17556",
-          "F12136",
-          "F2728"
-        ]
-      },
-      {
-        "item_id": "trav-110",
-        "language": "en",
-        "query": "I finished my master's in France but have since left the country. Can I still get the post-study job-seeking / business-creation permit to come back and look for work?",
-        "gold": [
-          "F17319"
-        ],
-        "got": [
-          "F17312",
-          "F2728",
-          "F2863",
-          "F12136"
-        ]
-      },
-      {
-        "item_id": "etu-102",
-        "language": "en",
-        "query": "If I switch to a different degree programme, could I lose my student residence permit?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F2713",
-          "F16922",
-          "F33453",
-          "F2728",
-          "F35799"
-        ]
-      },
-      {
-        "item_id": "etu-104",
-        "language": "en",
-        "query": "I'm in France without a residence permit. Can I enrol at university and apply for a student residence permit from inside France?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F11534",
-          "F2213",
-          "F2215",
-          "F33952",
-          "F1453"
-        ]
-      },
-      {
-        "item_id": "etu-105",
-        "language": "en",
-        "query": "I applied online to renew my student titre de séjour — do I get any proof of the application while I wait?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F17904",
-          "F16189",
-          "F16162",
-          "F12214",
-          "F3100"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "language": "en",
-        "query": "What do I need to meet to renew my residence permit and stay on student status?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F2215",
-          "F2257",
-          "F35799",
-          "F1383",
-          "F33453"
         ]
       },
       {
@@ -2132,9 +1680,9 @@
         ],
         "got": [
           "F32824",
-          "F2215",
-          "F12859",
           "F16507",
+          "F12859",
+          "F16003",
           "F12136"
         ]
       },
@@ -2148,10 +1696,10 @@
         ],
         "got": [
           "F2231",
-          "F1459",
           "F2713",
           "F20744",
-          "F22116"
+          "F22116",
+          "F17312"
         ]
       },
       {
@@ -2166,7 +1714,7 @@
           "F36401",
           "F407",
           "F62",
-          "F34441"
+          "F302"
         ]
       },
       {
@@ -2201,45 +1749,45 @@
   },
   "hybrid-lang": {
     "overall": {
-      "recall@1": 0.33838383838383834,
-      "hit@1": 0.4015151515151515,
-      "recall@3": 0.6622474747474748,
-      "hit@3": 0.7348484848484849,
-      "recall@5": 0.7291666666666666,
-      "hit@5": 0.7954545454545454,
-      "recall@10": 0.7443181818181818,
-      "hit@10": 0.8106060606060606,
-      "mrr": 0.569949494949495,
-      "ndcg@10": 0.592275985354396
+      "recall@1": 0.328525641025641,
+      "hit@1": 0.38461538461538464,
+      "recall@3": 0.6482371794871795,
+      "hit@3": 0.7211538461538461,
+      "recall@5": 0.7235576923076923,
+      "hit@5": 0.7980769230769231,
+      "recall@10": 0.7427884615384616,
+      "hit@10": 0.8173076923076923,
+      "mrr": 0.5599358974358974,
+      "ndcg@10": 0.5837571480269564
     },
     "by_language": {
       "en": {
-        "recall@1": 0.22853535353535354,
-        "hit@1": 0.2878787878787879,
-        "recall@3": 0.5669191919191919,
-        "hit@3": 0.6515151515151515,
-        "recall@5": 0.6477272727272727,
-        "hit@5": 0.7121212121212122,
-        "recall@10": 0.6704545454545454,
-        "hit@10": 0.7424242424242424,
-        "mrr": 0.4714646464646465,
-        "ndcg@10": 0.4959760387845637
+        "recall@1": 0.21314102564102566,
+        "hit@1": 0.2692307692307692,
+        "recall@3": 0.5849358974358975,
+        "hit@3": 0.6730769230769231,
+        "recall@5": 0.6586538461538461,
+        "hit@5": 0.7307692307692307,
+        "recall@10": 0.6875,
+        "hit@10": 0.7692307692307693,
+        "mrr": 0.47275641025641024,
+        "ndcg@10": 0.49960458242703665
       },
       "fr": {
-        "recall@1": 0.4482323232323232,
-        "hit@1": 0.5151515151515151,
-        "recall@3": 0.7575757575757576,
-        "hit@3": 0.8181818181818182,
-        "recall@5": 0.8106060606060606,
-        "hit@5": 0.8787878787878788,
-        "recall@10": 0.8181818181818182,
-        "hit@10": 0.8787878787878788,
-        "mrr": 0.6684343434343435,
-        "ndcg@10": 0.6885759319242283
+        "recall@1": 0.4439102564102564,
+        "hit@1": 0.5,
+        "recall@3": 0.7115384615384616,
+        "hit@3": 0.7692307692307693,
+        "recall@5": 0.7884615384615384,
+        "hit@5": 0.8653846153846154,
+        "recall@10": 0.7980769230769231,
+        "hit@10": 0.8653846153846154,
+        "mrr": 0.6471153846153845,
+        "ndcg@10": 0.6679097136268761
       }
     },
-    "n_queries": 152,
-    "n_missed_at_5": 27,
+    "n_queries": 124,
+    "n_missed_at_5": 21,
     "misses": [
       {
         "item_id": "sej-102",
@@ -2257,21 +1805,6 @@
         ]
       },
       {
-        "item_id": "sej-105",
-        "language": "en",
-        "query": "What happens if I submit my student residence permit renewal late?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F2215",
-          "F15763",
-          "F2257",
-          "F16507",
-          "F31267"
-        ]
-      },
-      {
         "item_id": "sej-114",
         "language": "fr",
         "query": "La préfecture refuse d'enregistrer ma demande de renouvellement de titre de séjour alors que je pense remplir les conditions : quels recours ai-je ?",
@@ -2282,8 +1815,8 @@
           "F35792",
           "F35799",
           "F17336",
-          "F17359",
-          "F2208"
+          "F2208",
+          "F17359"
         ]
       },
       {
@@ -2295,10 +1828,10 @@
         ],
         "got": [
           "F15813",
-          "F2215",
           "F22116",
-          "F35795",
-          "F17359"
+          "F17359",
+          "F2215",
+          "F2257"
         ]
       },
       {
@@ -2310,8 +1843,8 @@
           "F21921"
         ],
         "got": [
-          "F16162",
           "F2231",
+          "F16162",
           "F2651",
           "F16146",
           "F17312"
@@ -2327,26 +1860,10 @@
         ],
         "got": [
           "F2231",
+          "F16922",
           "F21516",
           "F2209",
-          "F302",
-          "F2208"
-        ]
-      },
-      {
-        "item_id": "visa-108",
-        "language": "en",
-        "query": "On a long-stay visitor visa, am I allowed to earn money from an activity in France, say as an auto-entrepreneur?",
-        "gold": [
-          "F16162",
           "F302"
-        ],
-        "got": [
-          "F35795",
-          "F2231",
-          "F15898",
-          "F2728",
-          "F2215"
         ]
       },
       {
@@ -2373,7 +1890,8 @@
         ],
         "got": [
           "F2728",
-          "F2215"
+          "F2215",
+          "F2733"
         ]
       },
       {
@@ -2401,63 +1919,10 @@
         ],
         "got": [
           "F2728",
+          "F2215",
           "F31442",
           "F21516",
-          "F15898",
-          "F2231"
-        ]
-      },
-      {
-        "item_id": "trav-110",
-        "language": "fr",
-        "query": "J'ai fait mon master en France mais je suis reparti à l'étranger après : est-ce que je peux encore demander le titre recherche d'emploi pour revenir chercher du travail ?",
-        "gold": [
-          "F17319"
-        ],
-        "got": [
-          "F17556",
-          "F12136",
-          "F2728"
-        ]
-      },
-      {
-        "item_id": "trav-110",
-        "language": "en",
-        "query": "I finished my master's in France but have since left the country. Can I still get the post-study job-seeking / business-creation permit to come back and look for work?",
-        "gold": [
-          "F17319"
-        ],
-        "got": [
-          "F2728",
-          "F12136"
-        ]
-      },
-      {
-        "item_id": "etu-102",
-        "language": "en",
-        "query": "If I switch to a different degree programme, could I lose my student residence permit?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F2713",
-          "F33453",
-          "F2650",
-          "F1563",
-          "F42"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "language": "en",
-        "query": "What do I need to meet to renew my residence permit and stay on student status?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F35799",
-          "F33453",
-          "F2215"
+          "F15898"
         ]
       },
       {
@@ -2486,6 +1951,7 @@
         "got": [
           "F31442",
           "F2728",
+          "F2215",
           "F21516",
           "F15898"
         ]
@@ -2540,11 +2006,11 @@
           "F265"
         ],
         "got": [
-          "F2863",
           "F16922",
+          "F2863",
+          "F2713",
           "F2231",
-          "F2215",
-          "F2713"
+          "F31037"
         ]
       },
       {
@@ -2555,11 +2021,11 @@
           "F13842"
         ],
         "got": [
-          "F2215",
           "F16507",
           "F16003",
           "F2208",
-          "F33453"
+          "F33453",
+          "F12118"
         ]
       },
       {
@@ -2587,10 +2053,10 @@
         ],
         "got": [
           "F2231",
-          "F1459",
           "F2713",
           "F20744",
-          "F22116"
+          "F22116",
+          "F17312"
         ]
       },
       {
@@ -2603,9 +2069,9 @@
         "got": [
           "F32824",
           "F407",
-          "F34441",
-          "F21516",
-          "F15898"
+          "F302",
+          "F2215",
+          "F34441"
         ]
       },
       {
@@ -2638,61 +2104,46 @@
   },
   "hybrid-trans": {
     "overall": {
-      "recall@1": 0.41792929292929293,
-      "hit@1": 0.5075757575757576,
-      "recall@3": 0.7178030303030303,
-      "hit@3": 0.7954545454545454,
-      "recall@5": 0.7821969696969697,
-      "hit@5": 0.8560606060606061,
-      "recall@10": 0.7973484848484849,
-      "hit@10": 0.8712121212121212,
-      "mrr": 0.6590909090909091,
-      "ndcg@10": 0.6646850461828148
+      "recall@1": 0.41025641025641024,
+      "hit@1": 0.49038461538461536,
+      "recall@3": 0.7091346153846154,
+      "hit@3": 0.7884615384615384,
+      "recall@5": 0.78125,
+      "hit@5": 0.8653846153846154,
+      "recall@10": 0.7908653846153846,
+      "hit@10": 0.875,
+      "mrr": 0.6508012820512821,
+      "ndcg@10": 0.6556027504967672
     },
     "by_language": {
       "en": {
-        "recall@1": 0.3876262626262626,
-        "hit@1": 0.5,
-        "recall@3": 0.678030303030303,
-        "hit@3": 0.7727272727272727,
-        "recall@5": 0.7537878787878788,
-        "hit@5": 0.8333333333333334,
-        "recall@10": 0.7765151515151515,
-        "hit@10": 0.8636363636363636,
-        "mrr": 0.6497474747474747,
-        "ndcg@10": 0.6407941604414013
+        "recall@1": 0.3766025641025641,
+        "hit@1": 0.4807692307692308,
+        "recall@3": 0.7067307692307693,
+        "hit@3": 0.8076923076923077,
+        "recall@5": 0.7740384615384616,
+        "hit@5": 0.8653846153846154,
+        "recall@10": 0.7836538461538461,
+        "hit@10": 0.8846153846153846,
+        "mrr": 0.6544871794871795,
+        "ndcg@10": 0.6432957873666585
       },
       "fr": {
-        "recall@1": 0.4482323232323232,
-        "hit@1": 0.5151515151515151,
-        "recall@3": 0.7575757575757576,
-        "hit@3": 0.8181818181818182,
-        "recall@5": 0.8106060606060606,
-        "hit@5": 0.8787878787878788,
-        "recall@10": 0.8181818181818182,
-        "hit@10": 0.8787878787878788,
-        "mrr": 0.6684343434343435,
-        "ndcg@10": 0.6885759319242283
+        "recall@1": 0.4439102564102564,
+        "hit@1": 0.5,
+        "recall@3": 0.7115384615384616,
+        "hit@3": 0.7692307692307693,
+        "recall@5": 0.7884615384615384,
+        "hit@5": 0.8653846153846154,
+        "recall@10": 0.7980769230769231,
+        "hit@10": 0.8653846153846154,
+        "mrr": 0.6471153846153845,
+        "ndcg@10": 0.6679097136268761
       }
     },
-    "n_queries": 152,
-    "n_missed_at_5": 19,
+    "n_queries": 124,
+    "n_missed_at_5": 14,
     "misses": [
-      {
-        "item_id": "sej-105",
-        "language": "en",
-        "query": "What happens if I submit my student residence permit renewal late?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1168",
-          "F2215",
-          "F1460",
-          "F15763",
-          "F1459"
-        ]
-      },
       {
         "item_id": "sej-114",
         "language": "fr",
@@ -2704,8 +2155,8 @@
           "F35792",
           "F35799",
           "F17336",
-          "F17359",
-          "F2208"
+          "F2208",
+          "F17359"
         ]
       },
       {
@@ -2718,8 +2169,8 @@
         "got": [
           "F17359",
           "F2208",
-          "F17336",
           "F15763",
+          "F17336",
           "F15813"
         ]
       },
@@ -2732,8 +2183,8 @@
           "F21921"
         ],
         "got": [
-          "F16162",
           "F2231",
+          "F16162",
           "F2651",
           "F16146",
           "F17312"
@@ -2782,64 +2233,6 @@
           "F36401",
           "F62",
           "F358"
-        ]
-      },
-      {
-        "item_id": "trav-110",
-        "language": "fr",
-        "query": "J'ai fait mon master en France mais je suis reparti à l'étranger après : est-ce que je peux encore demander le titre recherche d'emploi pour revenir chercher du travail ?",
-        "gold": [
-          "F17319"
-        ],
-        "got": [
-          "F17556",
-          "F12136",
-          "F2728"
-        ]
-      },
-      {
-        "item_id": "etu-104",
-        "language": "en",
-        "query": "I'm in France without a residence permit. Can I enrol at university and apply for a student residence permit from inside France?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1459",
-          "F11534",
-          "F32776",
-          "F1453",
-          "F22116"
-        ]
-      },
-      {
-        "item_id": "etu-105",
-        "language": "en",
-        "query": "I applied online to renew my student titre de séjour — do I get any proof of the application while I wait?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F16003",
-          "F302",
-          "F22117",
-          "F15763",
-          "F22116"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "language": "en",
-        "query": "What do I need to meet to renew my residence permit and stay on student status?",
-        "gold": [
-          "F2231"
-        ],
-        "got": [
-          "F1563",
-          "F35799",
-          "F1757",
-          "F33453",
-          "F1460"
         ]
       },
       {
@@ -2897,8 +2290,8 @@
           "F1460",
           "F15763",
           "F31057",
-          "F2215",
-          "F16507"
+          "F16507",
+          "F16003"
         ]
       },
       {
@@ -2912,8 +2305,8 @@
           "F17319",
           "F36401",
           "F2231",
-          "F16162",
-          "F2208"
+          "F2208",
+          "F16162"
         ]
       },
       {
@@ -2926,10 +2319,10 @@
         ],
         "got": [
           "F2231",
-          "F1459",
           "F2713",
           "F20744",
-          "F22116"
+          "F22116",
+          "F17312"
         ]
       },
       {
