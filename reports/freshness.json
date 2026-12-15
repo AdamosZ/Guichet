@@ -2,14 +2,408 @@
   "checked": 192,
   "changed": [
     {
+      "doc_id": "F10610",
+      "title": "Un étranger a-t-il besoin d'un visa pour un voyage en outre-mer ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10610",
+      "verified_before": "20 novembre 2024",
+      "verified_now": "20 novembre 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F10793",
+      "title": "Prêt conventionné (PC)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10793",
+      "verified_before": "02 octobre 2026",
+      "verified_now": "02 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F11144",
+      "title": "Maintien d'un étranger en zone d'attente",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11144",
+      "verified_before": "23 juillet 2025",
+      "verified_now": "23 juillet 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F11201",
+      "title": "Carte de résident permanent d'un étranger en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11201",
+      "verified_before": "01 mai 2026",
+      "verified_now": "01 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F11892",
+      "title": "Un étranger peut-il se faire retirer son titre de séjour en cours de validité ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11892",
+      "verified_before": "16 août 2024",
+      "verified_now": "16 août 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F12006",
+      "title": "Aide personnalisée au logement (APL)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12006",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F12136",
+      "title": "Je recherche un emploi",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17556",
+      "verified_before": "05 janvier 2023",
+      "verified_now": "01 avril 2026",
+      "sample_diff": [
+        "-Oui. Si vous êtes",
+        "-résident européen",
+        "-ou résident en Islande, au Liechtenstein ou en Suisse, vous êtes autorisé à venir en France pour chercher du travail comme demandeur d'emploi. Vous devez accomplir des démarches auprès de France Travail (anciennement Pôle emploi) et pouvez percevoir des allocations chômage, sous conditions. Votre situation diffère selon le pays d'où vous venez, et selon que vous percevez ou non des prestations de celui-ci.",
+        "+Lorsque je suis en recherche d'emploi, je peux dans un premier temps m'inscrire à France Travail (anciennement Pôle emploi). Ensuite, lors de ma recherche d'emploi ou lors de ma reprise d'activité, je dois accomplir différentes démarches.",
+        "+Quelle est votre situation ?",
+        "+Accéder aux informations générales"
+      ]
+    },
+    {
+      "doc_id": "F12189",
+      "title": "Comment un étranger peut revenir en France après être sorti de l'espace Schengen ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12189",
+      "verified_before": "10 avril 2024",
+      "verified_now": "10 avril 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1280",
+      "title": "Allocation de logement sociale (ALS)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1280",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F13132",
+      "title": "Allocation de logement familiale (ALF)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13132",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F13512",
+      "title": "Européen en France : entrée et séjour de moins de 3 mois",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13512",
+      "verified_before": "18 février 2025",
+      "verified_now": "18 février 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F13517",
+      "title": "Européen en France : refus d'entrée et éloignement",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13517",
+      "verified_before": "23 octobre 2026",
+      "verified_now": "23 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F13519",
+      "title": "Un étudiant européen peut-il travailler en France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13519",
+      "verified_before": "18 novembre 2026",
+      "verified_now": "18 novembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
       "doc_id": "F1375",
       "title": "Peut-on s'installer en France avec un titre de séjour européen ?",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1375",
-      "verified_before": "20 août 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-1 867,02 €",
-        "+1 897,35 €"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F14128",
+      "title": "Je déménage en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F14128",
+      "verified_before": "09 juillet 2024",
+      "verified_now": "09 juillet 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1453",
+      "title": "Peut-on s'installer ailleurs en Europe avec un titre de séjour français ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1453",
+      "verified_before": "28 avril 2025",
+      "verified_now": "28 avril 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F15371",
+      "title": "Quel droit au séjour pour un étranger ancien combattant de l'armée française ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15371",
+      "verified_before": "12 décembre 2023",
+      "verified_now": "12 décembre 2023",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1563",
+      "title": "Un étudiant peut-il bénéficier d'une aide au logement (APL, ALS, ALF) pour payer son loyer ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1563",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F15763",
+      "title": "Qu'est-ce qu'un récépissé de demande de titre de séjour ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15763",
+      "verified_before": "17 novembre 2023",
+      "verified_now": "17 novembre 2023",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F15813",
+      "title": "Carte de séjour temporaire - Jeune au pair",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15813",
+      "verified_before": "01 mai 2026",
+      "verified_now": "10 décembre 2026",
+      "sample_diff": [
+        "-Diverses modifications en matière de titres de séjour et d'autorisation de travail",
+        "-Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d'une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026.",
+        "-Le",
+        "-décret n°2026-1001 du 26 octobre 2026",
+        "-a modifié certaines dispositions du code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). Il a également modifié le code du travail en matière de renouvellement des autorisations de travail et de détachement de salariés d'entreprises implantées au Royaume-Uni.",
+        "-Cette page est en cours de mise à jour."
+      ]
+    },
+    {
+      "doc_id": "F15898",
+      "title": "Travail d'un étranger en France : carte de séjour - salarié/travailleur temporaire",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15898",
+      "verified_before": "01 mai 2026",
+      "verified_now": "08 décembre 2026",
+      "sample_diff": [
+        "-Diverses modifications en matière de titres de séjour et d'autorisation de travail",
+        "-Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d'une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026.",
+        "-Le",
+        "-décret n°2026-1001 du 26 octobre 2026",
+        "-a modifié certaines dispositions du code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). Il a également modifié le code du travail en matière de renouvellement des autorisations de travail et de détachement de salariés d'entreprises implantées au Royaume-Uni.",
+        "-Cette page est en cours de mise à jour."
+      ]
+    },
+    {
+      "doc_id": "F15913",
+      "title": "J'achète un logement",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15913",
+      "verified_before": "15 juillet 2022",
+      "verified_now": "15 juillet 2022",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F16003",
+      "title": "Carte de séjour d'un citoyen UE/EEE/Suisse travaillant en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16003",
+      "verified_before": "06 novembre 2026",
+      "verified_now": "06 novembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F16123",
+      "title": "Je veux obtenir un crédit immobilier",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16123",
+      "verified_before": "05 avril 2024",
+      "verified_now": "05 avril 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F16146",
+      "title": "Visa de court séjour Schengen (étranger en France pour 3 mois maximum)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16146",
+      "verified_before": "13 août 2026",
+      "verified_now": "13 août 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F16162",
+      "title": "Visa de long séjour (séjour de plus de 3 mois à 1 an)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16162",
+      "verified_before": "09 octobre 2026",
+      "verified_now": "09 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F16189",
+      "title": "Qu'est-ce que le visa de court séjour \"étudiant concours\" ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16189",
+      "verified_before": "03 novembre 2025",
+      "verified_now": "03 novembre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -19,20 +413,80 @@
       "verified_before": "01 juin 2026",
       "verified_now": "01 juin 2026",
       "sample_diff": [
-        "-Santé publique France",
-        "-Pour en savoir plus",
-        "+En savoir plus",
-        "-Santé publique France",
-        "-Pour en savoir plus",
-        "+En savoir plus"
+        "-Trouver sa convention collective",
+        "+Trouver sa convention collective et son accord d'entreprise s'il existe",
+        "-Trouver sa convention collective",
+        "+Trouver sa convention collective et son accord d'entreprise s'il existe",
+        "-Trouver sa convention collective",
+        "+Trouver sa convention collective et son accord d'entreprise s'il existe"
+      ]
+    },
+    {
+      "doc_id": "F16507",
+      "title": "Un proche est décédé",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16507",
+      "verified_before": "01 octobre 2026",
+      "verified_now": "01 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F16922",
       "title": "Carte talent : carte de séjour pluriannuelle d'un étranger en France",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F16922",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
+      "sample_diff": [
+        "-devant le ministre de l'intérieur),",
+        "+devant le ministre de l'intérieur)",
+        "-devant le ministre de l'intérieur),",
+        "+devant le ministre de l'intérieur)",
+        "-devant le ministre de l'intérieur),",
+        "+devant le ministre de l'intérieur)"
+      ]
+    },
+    {
+      "doc_id": "F17048",
+      "title": "Qu'est-ce que le contrat d'intégration républicaine (CIR) ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17048",
+      "verified_before": "26 juin 2026",
+      "verified_now": "26 juin 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F17146",
+      "title": "Qu'est-ce que la régularisation pour motif humanitaire ou exceptionnel d'un étranger en situation irrégulière ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17146",
+      "verified_before": "29 octobre 2026",
+      "verified_now": "29 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F17164",
+      "title": "Comment un étranger habitant en France et gravement malade peut-il obtenir un titre de séjour ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17164",
+      "verified_before": "01 mai 2026",
+      "verified_now": "08 décembre 2026",
       "sample_diff": [
         "-Diverses modifications en matière de titres de séjour et d'autorisation de travail",
         "-Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d'une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026.",
@@ -43,44 +497,48 @@
       ]
     },
     {
-      "doc_id": "F17164",
-      "title": "Comment un étranger habitant en France et gravement malade peut-il obtenir un titre de séjour ?",
-      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17164",
-      "verified_before": "01 mai 2026",
-      "verified_now": "01 mai 2026",
-      "sample_diff": [
-        "-Code de l'entrée et du séjour des étrangers et du droit d'asile : articles L425-1 à L425-10",
-        "+Code de l'entrée et du séjour des étrangers et du droit d'asile : articles L425-9 à L425-10"
-      ]
-    },
-    {
       "doc_id": "F17312",
       "title": "Stagiaire étranger en France : visa de long séjour ou carte de séjour",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17312",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-150 €",
-        "+100 €",
-        "+La décision de la préfecture sur votre demande doit vous être",
-        "+notifiée",
-        "+au plus tard 90 jours à compter du dépôt d'un dossier complet.",
-        "-1 867,02 €"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F17319",
       "title": "Carte de séjour ou VLS-TS - Recherche d'emploi/création d'entreprise",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17319",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-(master ou équivalent) et souhaitez travailler en France après vos études supérieures, vous pouvez demander un visa long séjour valant titre de séjour (VLS-TS) ou une carte de séjour",
-        "+(licence professionnelle, master ou équivalent) et souhaitez travailler en France après vos études supérieures, vous pouvez demander un visa long séjour valant titre de séjour (VLS-TS) ou une carte de séjour",
-        "-2 conditions",
-        "+3 conditions",
-        "+Justifier d'une assurance maladie",
-        "-Cette carte de séjour ne concerne"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F17335",
+      "title": "Autorisation provisoire de séjour (APS) pour volontaire en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17335",
+      "verified_before": "01 mai 2026",
+      "verified_now": "01 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -90,23 +548,177 @@
       "verified_before": "01 mai 2026",
       "verified_now": "01 mai 2026",
       "sample_diff": [
-        "-Code de l'entrée et du séjour des étrangers et du droit d'asile : articles L425-1 à L425-10",
-        "+Code de l'entrée et du séjour des étrangers et du droit d'asile : articles L425-9 à L425-10"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F17359",
       "title": "Carte de résident de longue durée-UE (étranger en France depuis 5 ans)",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17359",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-Diverses modifications en matière de titres de séjour et d'autorisation de travail",
-        "-Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d'une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026.",
-        "-Le",
-        "-décret n°2026-1001 du 26 octobre 2026",
-        "-a modifié certaines dispositions du code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). Il a également modifié le code du travail en matière de renouvellement des autorisations de travail et de détachement de salariés d'entreprises implantées au Royaume-Uni.",
-        "-Cette page est en cours de mise à jour."
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F17556",
+      "title": "Je recherche un emploi",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17556",
+      "verified_before": "01 avril 2026",
+      "verified_now": "01 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1765",
+      "title": "Espace Schengen : quelles sont les conditions d'entrée et de circulation ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1765",
+      "verified_before": "12 octobre 2025",
+      "verified_now": "12 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F17904",
+      "title": "Je prépare ma retraite",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17904",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F19315",
+      "title": "Carte de séjour en tant que membre de famille d'un Européen",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F19315",
+      "verified_before": "02 février 2024",
+      "verified_now": "02 février 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F21032",
+      "title": "Que doit faire un étranger en cas de perte de sa carte de séjour ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21032",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F21516",
+      "title": "Étranger en France : carte de séjour pluriannuelle - travailleur saisonnier",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21516",
+      "verified_before": "01 mai 2026",
+      "verified_now": "01 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2190",
+      "title": "Refus d'entrée en France d'un étranger",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2190",
+      "verified_before": "23 avril 2024",
+      "verified_now": "23 avril 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2191",
+      "title": "Attestation d'accueil",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2191",
+      "verified_before": "21 octobre 2025",
+      "verified_now": "21 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F21921",
+      "title": "Un étranger a-t-il besoin d'un visa pour venir en France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21921",
+      "verified_before": "12 octobre 2025",
+      "verified_now": "12 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2208",
+      "title": "Carte de résident de 10 ans d'un étranger en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2208",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "+Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :",
+        "+Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
       ]
     },
     {
@@ -116,42 +728,237 @@
       "verified_before": "06 novembre 2026",
       "verified_now": "06 novembre 2026",
       "sample_diff": [
+        "+Vous pouvez utiliser un simulateur pour vérifier si vos documents étrangers doivent être légalisés ou apostillés :",
+        "+Vérifier si un document étranger doit être authentifié par une légalisation ou une apostille",
+        "-devant le ministre de l'intérieur),",
+        "+devant le ministre de l'intérieur)",
         "+Imprimer toute la section",
-        "+Imprimer",
-        "-si elle a prolongé le délai d'instruction de 30 jours du fait de la complexité de votre dossier il s'agit d'un refus implicite.",
-        "+si elle a prolongé le délai d'instruction de 30 jours du fait de la complexité de votre dossier, il s'agit d'un refus implicite.",
-        "-si elle a prolongé le délai d'instruction de 30 jours du fait de la complexité de votre dossier il s'agit d'un refus implicite.",
-        "+si elle a prolongé le délai d'instruction de 30 jours du fait de la complexité de votre dossier, il s'agit d'un refus implicite."
+        "+Imprimer"
+      ]
+    },
+    {
+      "doc_id": "F22116",
+      "title": "Carte de séjour d'un étudiant européen",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22116",
+      "verified_before": "06 novembre 2026",
+      "verified_now": "06 novembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F22117",
+      "title": "Carte de séjour d'un retraité (ou inactif) citoyen UE/EEE/Suisse",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22117",
+      "verified_before": "01 avril 2026",
+      "verified_now": "01 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F22118",
+      "title": "Vol de la carte de séjour d'un Européen ou d'un membre de sa famille",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22118",
+      "verified_before": "26 juin 2026",
+      "verified_now": "26 juin 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F2215",
       "title": "Certificat de résidence d'1 an pour Algérien",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2215",
-      "verified_before": "01 août 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-Diverses modifications en matière de titres de séjour et d'autorisation de travail",
-        "-Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d'une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026.",
-        "-Le",
-        "-décret n°2026-1001 du 26 octobre 2026",
-        "-a modifié certaines dispositions du code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). Il a également modifié le code du travail en matière de renouvellement des autorisations de travail et de détachement de salariés d'entreprises implantées au Royaume-Uni.",
-        "-Cette page est en cours de mise à jour."
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F2231",
       "title": "Étudiant étranger en France : visa de long séjour ou titre de séjour",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2231",
-      "verified_before": "01 août 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-877,5 €",
-        "+891,8 €",
-        "-877,5 €",
-        "+891,8 €",
-        "-877,5 €",
-        "+891,8 €"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F22312",
+      "title": "Que doit faire un étranger en cas de vol de sa carte de séjour ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22312",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2257",
+      "title": "Certificat de résidence de 10 ans - Personne de nationalité algérienne",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2257",
+      "verified_before": "01 octobre 2024",
+      "verified_now": "01 octobre 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F24254",
+      "title": "Achat d'un véhicule neuf ou d'occasion",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F24254",
+      "verified_before": "31 octobre 2025",
+      "verified_now": "31 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2651",
+      "title": "Séjour de longue durée d'un Européen en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2651",
+      "verified_before": "01 avril 2026",
+      "verified_now": "01 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2672",
+      "title": "Un étranger en transit en France doit-il demander un visa ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2672",
+      "verified_before": "12 octobre 2025",
+      "verified_now": "12 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2687",
+      "title": "Un enfant étranger non européen doit-il avoir un titre de séjour ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2687",
+      "verified_before": "08 février 2024",
+      "verified_now": "08 février 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F10027",
+      "title": "Complémentaire santé solidaire (ex-CMU-C)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F10027",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F11167",
+      "title": "Une famille déjà en France peut-elle bénéficier d'un regroupement familial ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11167",
+      "verified_before": "12 janvier 2026",
+      "verified_now": "12 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F11370",
+      "title": "Voyage en avion : bagage perdu, retardé ou endommagé",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11370",
+      "verified_before": "29 février 2024",
+      "verified_now": "29 février 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F11534",
+      "title": "Permis international pour conduire à l'étranger",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11534",
+      "verified_before": "16 octobre 2026",
+      "verified_now": "16 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -161,10 +968,27 @@
       "verified_before": "06 mars 2026",
       "verified_now": "06 mars 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F11677",
+      "title": "Aide à la création ou à la reprise d'une entreprise (Acre)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11677",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -174,10 +998,12 @@
       "verified_before": "16 avril 2026",
       "verified_now": "16 avril 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
       ]
     },
     {
@@ -187,10 +1013,27 @@
       "verified_before": "10 avril 2025",
       "verified_now": "10 avril 2025",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F12118",
+      "title": "Changer l'adresse sur son certificat d'immatriculation",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12118",
+      "verified_before": "06 mars 2026",
+      "verified_now": "06 mars 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -200,10 +1043,12 @@
       "verified_before": "06 août 2026",
       "verified_now": "06 août 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
       ]
     },
     {
@@ -213,10 +1058,27 @@
       "verified_before": "28 mai 2026",
       "verified_now": "28 mai 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F12214",
+      "title": "Étudiant : bourse sur critères sociaux",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12214",
+      "verified_before": "10 avril 2026",
+      "verified_now": "10 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -226,9 +1088,12 @@
       "verified_before": "03 mars 2026",
       "verified_now": "03 mars 2026",
       "sample_diff": [
-        "-Ministère chargé de l'enseignement supérieur et de la recherche",
-        "-Pour en savoir plus",
-        "+En savoir plus"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -238,25 +1103,57 @@
       "verified_before": "22 juillet 2025",
       "verified_now": "22 juillet 2025",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1225",
+      "title": "Impôt sur le revenu - Salaire et autres revenus d'activité salariée imposables",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1225",
+      "verified_before": "01 juin 2026",
+      "verified_now": "01 juin 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1228",
+      "title": "Impôt sur le revenu - Déclarer les sommes perçues par un jeune",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1228",
+      "verified_before": "18 août 2026",
+      "verified_now": "18 août 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F1260",
       "title": "Famille d'accueil (assistant familial)",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1260",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-vous-même, en tant qu'assistant(e) familial(e)",
-        "-les personnes majeures vivant à votre domicile (conjoint, partenaire, parent, colocataire,...)",
-        "-les personnes mineures de plus de 13 ans vivant à votre domicile, à l'exception des enfants accueillis dans le cadre de l'aide sociale à l'enfance.",
-        "+Vous-même, en tant qu'assistant(e) familial(e)",
-        "+Les personnes majeures vivant à votre domicile (conjoint, partenaire, parent, colocataire,...)",
-        "+Les personnes mineures de plus de 13 ans vivant à votre domicile, à l'exception des enfants accueillis dans le cadre de l'aide sociale à l'enfance."
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -266,24 +1163,117 @@
       "verified_before": "05 octobre 2026",
       "verified_now": "05 octobre 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F12859",
+      "title": "Assurance maladie d'un étranger qui s'installe en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12859",
+      "verified_before": "02 avril 2024",
+      "verified_now": "02 avril 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F13213",
       "title": "Allocations familiales (famille de 2 enfants ou plus)",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13213",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-enfant à charge. Vous devez lui déclarer la naissance (en transmettant une copie du",
-        "+enfant à charge.",
-        "+Vous devez lui déclarer la naissance (en transmettant une copie du",
-        "-1 144,21 €",
-        "+1 162,80 €"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1383",
+      "title": "Adoption : comment faire une demande d'agrément ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1383",
+      "verified_before": "22 juillet 2026",
+      "verified_now": "22 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F13842",
+      "title": "Sécurité sociale : comment un étranger peut-il prouver qu'il est en situation régulière en France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F13842",
+      "verified_before": "13 mars 2026",
+      "verified_now": "13 mars 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1459",
+      "title": "Conduire en France avec un permis étranger pendant un court séjour ou la durée des études",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1459",
+      "verified_before": "01 juin 2026",
+      "verified_now": "01 juin 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1460",
+      "title": "Échange de permis de conduire obtenu hors Europe (UE/EEE) - installation en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1460",
+      "verified_before": "01 juin 2026",
+      "verified_now": "01 juin 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F15402",
+      "title": "Apatride : statut, titre de séjour, document de voyage",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F15402",
+      "verified_before": "01 juillet 2026",
+      "verified_now": "01 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -293,9 +1283,12 @@
       "verified_before": "21 août 2026",
       "verified_now": "21 août 2026",
       "sample_diff": [
-        "-Caisse nationale d'assurance maladie (Cnam)",
-        "-Pour en savoir plus",
-        "+En savoir plus"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -305,10 +1298,267 @@
       "verified_before": "11 juin 2026",
       "verified_now": "11 juin 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F17293",
+      "title": "Taxe annuelle sur les logements vacants (TLV) et taxe d'habitation sur les logements vacants (THLV)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17293",
+      "verified_before": "11 juin 2025",
+      "verified_now": "11 juin 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1757",
+      "title": "Conduire en France avec un permis européen (UE/EEE)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1757",
+      "verified_before": "22 août 2025",
+      "verified_now": "22 août 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F1764",
+      "title": "L'époux étranger d'un Français peut-il séjourner en France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1764",
+      "verified_before": "04 août 2026",
+      "verified_now": "04 août 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F17760",
+      "title": "Assurance maladie d'un étranger en vacances (ou court séjour) en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F17760",
+      "verified_before": "13 mars 2026",
+      "verified_now": "13 mars 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F18362",
+      "title": "Obligation de quitter le territoire français (OQTF)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18362",
+      "verified_before": "13 novembre 2024",
+      "verified_now": "13 novembre 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F18910",
+      "title": "Mise à jour du livret de famille à la suite d'un changement d'état civil (naissance, divorce, etc.)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F18910",
+      "verified_before": "23 novembre 2026",
+      "verified_now": "23 novembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F200",
+      "title": "Déroulement d'une hospitalisation et prise en charge par l'Assurance maladie",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200",
+      "verified_before": "01 mars 2026",
+      "verified_now": "01 mars 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2008",
+      "title": "Prime de déménagement",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2008",
+      "verified_before": "01 avril 2026",
+      "verified_now": "01 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F20634",
+      "title": "Engin non homologué (quad, mini moto, motocross …) : quelles sont les règles (déclaration, conduite...) ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F20634",
+      "verified_before": "01 juin 2026",
+      "verified_now": "01 juin 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F20744",
+      "title": "Un salarié peut-il garder la complémentaire santé (mutuelle) employeur à la fin de son contrat ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F20744",
+      "verified_before": "26 novembre 2025",
+      "verified_now": "26 novembre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F21478",
+      "title": "Colocation et assurance habitation",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21478",
+      "verified_before": "17 avril 2025",
+      "verified_now": "17 avril 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F21765",
+      "title": "Sortie ou voyage scolaires à l'école primaire (maternelle ou élémentaire)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F21765",
+      "verified_before": "30 octobre 2026",
+      "verified_now": "30 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2213",
+      "title": "Naturalisation française par décret",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2213",
+      "verified_before": "16 juillet 2026",
+      "verified_now": "16 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2214",
+      "title": "Réintégration dans la nationalité française par décret",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2214",
+      "verified_before": "16 juillet 2026",
+      "verified_now": "16 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F225",
+      "title": "Identification ou affiliation à la Sécurité sociale : quelles différences ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F225",
+      "verified_before": "13 mars 2026",
+      "verified_now": "13 mars 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F22575",
+      "title": "Sortie ou voyage scolaires au collège et au lycée",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22575",
+      "verified_before": "17 février 2026",
+      "verified_now": "17 février 2026",
+      "sample_diff": [
+        "-si vous rencontrez des difficultés pour payer la sortie scolaire, vous pouvez demander à bénéficier d'une aide financière au secrétariat de l'établissement scolaire fréquenté.",
+        "+Si vous rencontrez des difficultés pour payer la sortie scolaire, vous pouvez demander à bénéficier d'une aide financière au secrétariat de l'établissement scolaire fréquenté.",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F2273",
+      "title": "Voyager en Europe avec une arme : carte européenne d'armes à feu",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2273",
+      "verified_before": "03 février 2026",
+      "verified_now": "03 février 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -318,10 +1568,42 @@
       "verified_before": "16 juin 2026",
       "verified_now": "16 juin 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F2384",
+      "title": "Virement bancaire",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2384",
+      "verified_before": "01 septembre 2026",
+      "verified_now": "01 septembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2385",
+      "title": "Plan d'épargne en actions (PEA)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2385",
+      "verified_before": "22 mai 2026",
+      "verified_now": "22 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -331,8 +1613,12 @@
       "verified_before": "22 mai 2026",
       "verified_now": "22 mai 2026",
       "sample_diff": [
-        "-Fonctionnement du compte bancaire",
-        "-Institut national de la consommation (INC)"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -342,10 +1628,87 @@
       "verified_before": "19 octobre 2026",
       "verified_now": "19 octobre 2026",
       "sample_diff": [
-        "-déjà un compte de dépôt",
-        "+déjà un compte de dépôt individuel",
-        "-Titulaire d'un compte collectif.",
-        "+Titulaire d'un compte collectif (compte joint ou compte indivis)."
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F24465",
+      "title": "Quel justificatif fournir pour s'inscrire à France Travail (anciennement Pôle emploi) ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F24465",
+      "verified_before": "21 janvier 2025",
+      "verified_now": "21 janvier 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F265",
+      "title": "Carte Vitale",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F265",
+      "verified_before": "29 août 2026",
+      "verified_now": "29 août 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2650",
+      "title": "Remise d'un étranger à un autre pays européen",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2650",
+      "verified_before": "25 novembre 2024",
+      "verified_now": "25 novembre 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2653",
+      "title": "Séjour en France de la famille d'un citoyen européen",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2653",
+      "verified_before": "08 avril 2024",
+      "verified_now": "08 avril 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2675",
+      "title": "Quel recours en cas de rejet d'une demande d'asile par l'Ofpra ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2675",
+      "verified_before": "18 novembre 2025",
+      "verified_now": "18 novembre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -355,25 +1718,87 @@
       "verified_before": "07 octobre 2025",
       "verified_now": "07 octobre 2025",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F2718",
+      "title": "Document de circulation pour étranger mineur (DCEM)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2718",
+      "verified_before": "30 juillet 2024",
+      "verified_now": "30 juillet 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F2728",
       "title": "Autorisation de travail d'un salarié étranger en France",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2728",
-      "verified_before": "18 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-Diverses modifications en matière de titres de séjour et d'autorisation de travail",
-        "-Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d'une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026.",
-        "-Le",
-        "-décret n°2026-1001 du 26 octobre 2026",
-        "-a modifié certaines dispositions du code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). Il a également modifié le code du travail en matière de renouvellement des autorisations de travail et de détachement de salariés d'entreprises implantées au Royaume-Uni.",
-        "-Cette page est en cours de mise à jour."
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2733",
+      "title": "Autorisation de travail d'un Algérien salarié en France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2733",
+      "verified_before": "02 avril 2021",
+      "verified_now": "02 avril 2021",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2782",
+      "title": "Interdiction de retour sur le territoire français (IRTF)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2782",
+      "verified_before": "21 octobre 2025",
+      "verified_now": "21 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2863",
+      "title": "Inscription d'un étranger dans l'enseignement supérieur",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2863",
+      "verified_before": "05 décembre 2025",
+      "verified_now": "05 décembre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -383,25 +1808,42 @@
       "verified_before": "31 août 2026",
       "verified_now": "31 août 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
       ]
     },
     {
       "doc_id": "F2882",
       "title": "Prime d'activité : salarié ou fonctionnaire",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2882",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-726,29 €",
-        "+738,09 €",
-        "-1 698,78 €",
-        "+1 726,38 €",
-        "-726,29 €",
-        "+738,09 €"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F2890",
+      "title": "Brevet de sécurité routière (BSR), catégorie AM du permis de conduire",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2890",
+      "verified_before": "10 juin 2025",
+      "verified_now": "10 juin 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -411,38 +1853,102 @@
       "verified_before": "18 septembre 2026",
       "verified_now": "18 septembre 2026",
       "sample_diff": [
-        "-Résilier le contrat de réservation d'un appartement vendu sur plan",
-        "-Modèle de document"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F302",
       "title": "Carte de séjour temporaire \"visiteur\" d'un étranger en France",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F302",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-Diverses modifications en matière de titres de séjour et d'autorisation de travail",
-        "-Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d'une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026.",
-        "-Le",
-        "-décret n°2026-1001 du 26 octobre 2026",
-        "-a modifié certaines dispositions du code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA). Il a également modifié le code du travail en matière de renouvellement des autorisations de travail et de détachement de salariés d'entreprises implantées au Royaume-Uni.",
-        "-Cette page est en cours de mise à jour."
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F3077",
+      "title": "Accident de la vie courante : indemnisation par l'assurance",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3077",
+      "verified_before": "10 avril 2026",
+      "verified_now": "10 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F3100",
       "title": "Salarié étranger : quelles sont les conditions nécessaires pour obtenir une autorisation de travail ?",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3100",
-      "verified_before": "18 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-2 800,53 €",
-        "+2 846,02 €",
-        "-2 800,53 €",
-        "+2 846,02 €",
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F31037",
+      "title": "Quel est le titre de séjour délivré à un mineur étranger isolé à sa majorité ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31037",
+      "verified_before": "13 mars 2025",
+      "verified_now": "13 mars 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F31039",
+      "title": "Quels liens privés et familiaux peut invoquer un étranger pour être admis au séjour en France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31039",
+      "verified_before": "21 octobre 2025",
+      "verified_now": "21 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F31057",
+      "title": "Demande de permis de conduire : quels justificatifs d'identité sont acceptés ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31057",
+      "verified_before": "27 avril 2026",
+      "verified_now": "27 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -452,10 +1958,27 @@
       "verified_before": "10 avril 2025",
       "verified_now": "10 avril 2025",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F31268",
+      "title": "Assurance auto : comment se déroule l'expertise ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31268",
+      "verified_before": "22 avril 2026",
+      "verified_now": "22 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -465,10 +1988,42 @@
       "verified_before": "09 juin 2026",
       "verified_now": "09 juin 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F31442",
+      "title": "Impôt sur le revenu d'un Français qui part vivre ou travailler à l'étranger",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31442",
+      "verified_before": "15 avril 2026",
+      "verified_now": "15 avril 2026",
+      "sample_diff": [
+        "-Toutefois, par dérogation, et en application d'accords particuliers signés avec certains États (Allemagne, Belgique, Espagne, Italie et Suisse), les revenus perçus par les travailleurs frontaliers sont",
+        "+Toutefois, par dérogation, et en application d'accords particuliers signés avec certains États (Allemagne, Espagne, Italie et Suisse), les revenus perçus par les travailleurs frontaliers sont",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F3152",
+      "title": "Impôt sur le revenu - Comment sont imposées les indemnités d'arrêt de travail ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F3152",
+      "verified_before": "15 avril 2026",
+      "verified_now": "15 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -478,20 +2033,470 @@
       "verified_before": "01 janvier 2026",
       "verified_now": "01 janvier 2026",
       "sample_diff": [
-        "-Si vous êtes une association agissant en quartier prioritaire et souhaitez obtenir une subvention pour la politique de la ville, vous pouvez faire votre demande en ligne ou par courrier.",
-        "-En ligne",
-        "+Si vous êtes une association agissant en quartier prioritaire et souhaitez obtenir une subvention pour la politique de la ville, vous pouvez faire votre demande en ligne :",
-        "-Par courrier",
-        "-Dossier de demande de subvention - Politique de la ville",
-        "-Où s'adresser ?"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F31969",
+      "title": "Que faire en cas de difficulté lors d'une demande de titre de séjour ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F31969",
+      "verified_before": "03 juillet 2024",
+      "verified_now": "03 juillet 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F32131",
+      "title": "Gratification minimale d'un stagiaire étudiant ou élève dans une entreprise",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32131",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F32277",
+      "title": "Que faire de son véhicule quand on part s'installer à l'étranger ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32277",
+      "verified_before": "13 janvier 2025",
+      "verified_now": "13 janvier 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F32721",
+      "title": "Qu'est-ce qu'une interdiction de sortie du territoire français pour terrorisme ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32721",
+      "verified_before": "11 mars 2026",
+      "verified_now": "11 mars 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F32776",
+      "title": "De retour en France après une expatriation, comment retrouver son permis de conduire français échangé contre un permis délivré à l'étranger ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32776",
+      "verified_before": "28 février 2025",
+      "verified_now": "28 février 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F32824",
+      "title": "Quelle assurance maladie lors du retour en France après avoir travaillé comme expatrié ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32824",
+      "verified_before": "02 octobre 2025",
+      "verified_now": "02 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F33071",
+      "title": "Étranger en France : comment acheter un timbre fiscal ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33071",
+      "verified_before": "19 avril 2024",
+      "verified_now": "19 avril 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F33072",
+      "title": "Un étudiant peut-il faire une césure dans ses études ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33072",
+      "verified_before": "19 octobre 2026",
+      "verified_now": "19 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F33078",
+      "title": "Que signifie le numéro de Sécurité sociale ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33078",
+      "verified_before": "14 septembre 2026",
+      "verified_now": "14 septembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F33307",
+      "title": "Inscription consulaire au registre des Français établis hors de France",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33307",
+      "verified_before": "29 septembre 2025",
+      "verified_now": "29 septembre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F33430",
+      "title": "Déclaration de nationalité française de l'ascendant d'un Français",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33430",
+      "verified_before": "01 mai 2026",
+      "verified_now": "01 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F33453",
+      "title": "Garantie Visale : caution pour le locataire (impayés et dégradations)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33453",
+      "verified_before": "23 janvier 2026",
+      "verified_now": "23 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F33626",
+      "title": "Comment trouver son décret de naturalisation publié au Journal officiel ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33626",
+      "verified_before": "23 octobre 2026",
+      "verified_now": "23 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
       "doc_id": "F33952",
       "title": "Étranger en France : carte de séjour pluriannuelle - salarié détaché ICT",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33952",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F33974",
+      "title": "Qu'est-ce que l'aide au retour et à la réinsertion ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33974",
+      "verified_before": "23 décembre 2025",
+      "verified_now": "23 décembre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34047",
+      "title": "Qu'est-ce que la protection universelle maladie (Puma) ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34308",
+      "verified_before": "13 mai 2026",
+      "verified_now": "13 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34070",
+      "title": "Avec quels documents un mineur étranger peut-il sortir de France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34070",
+      "verified_before": "31 mai 2024",
+      "verified_now": "31 mai 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34306",
+      "title": "La couverture maladie universelle (CMU) existe-t-elle toujours ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34306",
+      "verified_before": "31 août 2026",
+      "verified_now": "31 août 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34328",
+      "title": "Impôt sur le revenu - Calcul de l'impôt",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34328",
+      "verified_before": "15 avril 2026",
+      "verified_now": "15 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34441",
+      "title": "Carte européenne d'assurance maladie (CEAM)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34441",
+      "verified_before": "22 octobre 2026",
+      "verified_now": "22 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34717",
+      "title": "Comment obtenir la nationalité française ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34717",
+      "verified_before": "24 avril 2025",
+      "verified_now": "24 avril 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34741",
+      "title": "Naturalisation française : quels justificatifs d'état civil et de nationalité ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34741",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34745",
+      "title": "Naturalisation française : quels justificatifs de domicile fournir ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34745",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34746",
+      "title": "Naturalisation française : quels justificatifs de revenus et d'impôts ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34746",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34758",
+      "title": "Naturalisation française : quels justificatifs si l'on vit en couple ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34758",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34764",
+      "title": "Naturalisation française : quels justificatifs pour les enfants mineurs ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34764",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34777",
+      "title": "Naturalisation française : quels justificatifs si l'on est divorcé ou veuf ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34777",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F34953",
+      "title": "Un demandeur d'asile peut-il demander un titre de séjour ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34953",
+      "verified_before": "21 juin 2021",
+      "verified_now": "21 juin 2021",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F35032",
+      "title": "Que doit faire un Britannique ou un membre de sa famille pour vivre en France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35032",
+      "verified_before": "30 octobre 2025",
+      "verified_now": "30 octobre 2025",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F35156",
+      "title": "Un étranger sans titre de séjour peut-il faire venir sa famille en France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35156",
+      "verified_before": "26 juin 2026",
+      "verified_now": "26 juin 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F35792",
+      "title": "Carte de séjour pluriannuelle \"talent-famille\"",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35792",
+      "verified_before": "01 mai 2026",
+      "verified_now": "10 décembre 2026",
       "sample_diff": [
         "-Diverses modifications en matière de titres de séjour et d'autorisation de travail",
         "-Les délais de notification des décisions par le préfet, le délai de refus implicite, le refus de renouvellement ou le retrait d'une carte bleue européenne et les conditions de rémunérations des cartes de séjour salariés ICT/stagiaires ICT et mobile sont modifiés à compter du 30 octobre 2026.",
@@ -505,15 +2510,30 @@
       "doc_id": "F35795",
       "title": "Carte de séjour \"entrepreneur/profession libérale\" d'un étranger en France",
       "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35795",
-      "verified_before": "01 juin 2026",
+      "verified_before": "01 décembre 2026",
       "verified_now": "01 décembre 2026",
       "sample_diff": [
-        "-S'il s'agit une actiivté",
-        "+S'il s'agit une activité",
-        "-1 867,02 €",
-        "+1 897,35 €",
-        "-1 867,02 €",
-        "+1 897,35 €"
+        "-Votre assiduité et le sérieux de votre participation aux formations prescrites dans le cadre du",
+        "+Assiduité et sérieux de votre participation aux formations prescrites dans le cadre du",
+        "-Votre connaissance de la langue française à un niveau A2",
+        "+Connaissance de la langue française à un niveau A2",
+        "-re",
+        "+ère"
+      ]
+    },
+    {
+      "doc_id": "F35799",
+      "title": "Carte de séjour pluriannuelle",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35799",
+      "verified_before": "01 mai 2026",
+      "verified_now": "01 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -523,12 +2543,57 @@
       "verified_before": "20 novembre 2026",
       "verified_now": "20 novembre 2026",
       "sample_diff": [
-        "-Ministère chargé des finances",
-        "-Pour en savoir plus",
-        "+En savoir plus",
-        "-Ministère chargé des finances",
-        "-Pour en savoir plus",
-        "+En savoir plus"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F35807",
+      "title": "Que doit faire un étranger en cas de changement d'adresse ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35807",
+      "verified_before": "01 mai 2026",
+      "verified_now": "01 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F35808",
+      "title": "Que doit faire un étranger en cas de changement d'état civil ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F35808",
+      "verified_before": "27 septembre 2021",
+      "verified_now": "27 septembre 2021",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F359",
+      "title": "Quelle est la date limite pour faire sa déclaration de revenus pour les impôts ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F359",
+      "verified_before": "05 juin 2026",
+      "verified_now": "20 novembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -538,10 +2603,27 @@
       "verified_before": "11 août 2025",
       "verified_now": "11 août 2025",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-de 09h00 à 11h15-de 13h00 à 16h15",
+        "+de 08h30 à 11h15-de 13h00 à 16h15",
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations"
+      ]
+    },
+    {
+      "doc_id": "F36401",
+      "title": "Quels sont les impôts payés par un étranger en France ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F36401",
+      "verified_before": "15 avril 2026",
+      "verified_now": "15 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -551,9 +2633,12 @@
       "verified_before": "05 juin 2026",
       "verified_now": "05 juin 2026",
       "sample_diff": [
-        "-Ministère chargé des finances",
-        "-Pour en savoir plus",
-        "+En savoir plus"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -563,9 +2648,207 @@
       "verified_before": "04 août 2026",
       "verified_now": "04 août 2026",
       "sample_diff": [
-        "-Ministère chargé de l'intérieur",
-        "-Pour en savoir plus",
-        "+En savoir plus"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F38579",
+      "title": "Vous êtes (ou allez être) étudiant : aides financières",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F38579",
+      "verified_before": "04 mai 2026",
+      "verified_now": "04 mai 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F39",
+      "title": "Quels titres de séjour un ressortissant étranger doit-il avoir pour rester en France plus de 3 mois ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39",
+      "verified_before": "08 juillet 2026",
+      "verified_now": "08 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F39152",
+      "title": "Complément de libre choix de mode de garde (CMG) : emploi direct",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39152",
+      "verified_before": "26 juin 2026",
+      "verified_now": "26 juin 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F39426",
+      "title": "Naturalisation française : comment passer l'examen civique ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F39426",
+      "verified_before": "16 juillet 2026",
+      "verified_now": "16 juillet 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F407",
+      "title": "Assurance maladie d'un Français vivant à l'étranger",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F407",
+      "verified_before": "11 janvier 2023",
+      "verified_now": "11 janvier 2023",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F42",
+      "title": "Taxe d'habitation sur les résidences secondaires (THRS)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F42",
+      "verified_before": "24 août 2026",
+      "verified_now": "24 août 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F591",
+      "title": "Documents d'identité nécessaires pour voyager en avion",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F591",
+      "verified_before": "10 décembre 2024",
+      "verified_now": "10 décembre 2024",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F62",
+      "title": "Comment déterminer son domicile fiscal ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F62",
+      "verified_before": "01 janvier 2026",
+      "verified_now": "01 janvier 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F675",
+      "title": "Sécurité sociale d'un étudiant sans activité professionnelle",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F675",
+      "verified_before": "13 août 2026",
+      "verified_now": "13 août 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F725",
+      "title": "Séjour à l'hôpital",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F725",
+      "verified_before": "20 novembre 2026",
+      "verified_now": "11 décembre 2026",
+      "sample_diff": [
+        "+Si cette lettre est dématéralisée et que vous avez un",
+        "+espace numérique de santé (ENS)",
+        "+, elle vous est adressée par messagerie via l'ENS et versée dans votre dossier médical partagé.",
+        "+En revanche, cette lettre vous est remise sous un format papier dans tous les cas de figure suivants :",
+        "+La lettre est dématérialisée",
+        "+Vous ne disposez pas d'un ENS"
+      ]
+    },
+    {
+      "doc_id": "F748",
+      "title": "Hospitalisation : quels sont les droits du patient ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F748",
+      "verified_before": "09 septembre 2026",
+      "verified_now": "09 septembre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F752",
+      "title": "Qu'est-ce que la résidence principale pour les impôts ?",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F752",
+      "verified_before": "15 avril 2026",
+      "verified_now": "15 avril 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F847",
+      "title": "Perte de la carte de séjour d'un citoyen européen ou d'un membre de sa famille",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F847",
+      "verified_before": "30 octobre 2026",
+      "verified_now": "30 octobre 2026",
+      "sample_diff": [
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
       ]
     },
     {
@@ -575,118 +2858,200 @@
       "verified_before": "06 février 2026",
       "verified_now": "06 février 2026",
       "sample_diff": [
-        "-de 08h30 à 12h15",
-        "+de 08h30 à 12h15-de 14h00 à 16h15",
-        "-de 13h00 à 16h15",
-        "+de 09h00 à 11h15-de 13h00 à 16h15"
+        "-manque des informations",
+        "-(préciser lesquelles)",
+        "+manque des",
+        "+informations",
+        "-(préciser",
+        "-lesquelles)"
+      ]
+    },
+    {
+      "doc_id": "F967",
+      "title": "Visites médicales de l'enfant : examens obligatoires",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F967",
+      "verified_before": "29 juillet 2026",
+      "verified_now": "29 juillet 2026",
+      "sample_diff": [
+        "+À savoir",
+        "+Les 20 examens médicaux obligatoires de santé de l'enfant sont tous notés dans le",
+        "+carnet de santé de l'enfant",
+        "+. Ce dernier est obligatoirement remis aux parents avant la sortie. Y figure notamment l'examen de santé réalisé avant le 8",
+        "+eme",
+        "+jour de vie. La partie surveillance médicale du carnet de santé débute avec l'examen à réaliser au cours de la 2"
       ]
     }
   ],
   "missing": [],
   "affected_items": [
     {
-      "item_id": "sej-105",
+      "item_id": "trav-109",
       "pages": [
-        "F2231"
+        "F1228",
+        "F32131"
       ],
-      "question_en": "What happens if I submit my student residence permit renewal late?"
+      "question_en": "I did a 3-month internship in France and was paid an internship stipend (gratification). Do I owe income tax on it?"
     },
     {
-      "item_id": "sej-108",
+      "item_id": "trav-114",
       "pages": [
-        "F2231"
+        "F15898"
       ],
-      "question_en": "If I repeat a year at uni, can that block the renewal of my student titre de séjour?"
+      "question_en": "I'm an international student in France and I've landed a permanent job (CDI). How do I switch from a student permit to a salarié permit?"
     },
     {
-      "item_id": "sej-110",
+      "item_id": "arg-104",
       "pages": [
-        "F302"
+        "F1228",
+        "F32131"
       ],
-      "question_en": "How long is a 'visiteur' carte de séjour valid for, and can I keep renewing it?"
+      "question_en": "I did a paid internship in France. Do I have to declare my internship stipend for income tax?"
     },
     {
-      "item_id": "visa-107",
+      "item_id": "proc-103",
       "pages": [
-        "F2231"
+        "F1459",
+        "F1460",
+        "F1757"
       ],
-      "question_en": "I'm in France on a tourist visa. Can I switch to a student residence permit here, without going home to get a student visa?"
-    },
-    {
-      "item_id": "visa-108",
-      "pages": [
-        "F302"
-      ],
-      "question_en": "On a long-stay visitor visa, am I allowed to earn money from an activity in France, say as an auto-entrepreneur?"
-    },
-    {
-      "item_id": "trav-107",
-      "pages": [
-        "F17312"
-      ],
-      "question_en": "I've been offered a 2-month unpaid internship at a French lab. Can I come on a short-stay visa instead of a long-stay one?"
-    },
-    {
-      "item_id": "trav-108",
-      "pages": [
-        "F17312"
-      ],
-      "question_en": "My internship in France has been extended past the end of my long-stay intern visa. What do I need to do to stay?"
-    },
-    {
-      "item_id": "trav-110",
-      "pages": [
-        "F17319"
-      ],
-      "question_en": "I finished my master's in France but have since left the country. Can I still get the post-study job-seeking / business-creation permit to come back and look for work?"
-    },
-    {
-      "item_id": "trav-111",
-      "pages": [
-        "F17319"
-      ],
-      "question_en": "For the post-graduation job-seeking / business-creation permit, do I apply for a residence card or a VLS-TS, and when?"
-    },
-    {
-      "item_id": "etu-102",
-      "pages": [
-        "F2231"
-      ],
-      "question_en": "If I switch to a different degree programme, could I lose my student residence permit?"
-    },
-    {
-      "item_id": "etu-104",
-      "pages": [
-        "F2231"
-      ],
-      "question_en": "I'm in France without a residence permit. Can I enrol at university and apply for a student residence permit from inside France?"
-    },
-    {
-      "item_id": "etu-105",
-      "pages": [
-        "F2231"
-      ],
-      "question_en": "I applied online to renew my student titre de séjour — do I get any proof of the application while I wait?"
-    },
-    {
-      "item_id": "etu-106",
-      "pages": [
-        "F2231"
-      ],
-      "question_en": "What do I need to meet to renew my residence permit and stay on student status?"
-    },
-    {
-      "item_id": "arg-102",
-      "pages": [
-        "F2413",
-        "F2417"
-      ],
-      "question_en": "Banks keep turning me down for an account. Is there an official way to force a bank to open one for me?"
+      "question_en": "I'm an international student with a student titre de séjour. Do I have to exchange my driving licence for a French one?"
     }
   ],
-  "checked_at": "2026-12-07 19:39 UTC",
+  "checked_at": "2026-12-15 01:50 UTC",
   "auto": {
     "cleared": [
+      {
+        "item_id": "sej-101",
+        "pages": [
+          "F12189"
+        ],
+        "question_en": "I'm waiting for my first titre de séjour and all I have is the application deposit attestation. If I fly home outside Schengen, can I get back into France?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-102",
+        "pages": [
+          "F12189"
+        ],
+        "question_en": "My student residence permit has expired but I have a renewal récépissé. Can I travel abroad and come back on it?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-103",
+        "pages": [
+          "F14128",
+          "F35807"
+        ],
+        "question_en": "I just moved flats. Do I have to update the address on my residence permit, and how long do I have to do it?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-104",
+        "pages": [
+          "F35807"
+        ],
+        "question_en": "After declaring my new address, do I need a new residence card printed, and how much would it cost?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-109",
+        "pages": [
+          "F11892"
+        ],
+        "question_en": "I was let go during my trial period. Can my 'salarié' residence permit be taken away because I'm now unemployed?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-111",
+        "pages": [
+          "F18362"
+        ],
+        "question_en": "I got an OQTF after my student permit was refused. How long do I have to leave France?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-113",
+        "pages": [
+          "F15763"
+        ],
+        "question_en": "What happens if my residence permit runs out before the prefecture has processed my renewal application?",
+        "reasons": []
+      },
+      {
+        "item_id": "sej-114",
+        "pages": [
+          "F31969"
+        ],
+        "question_en": "The prefecture won't even register my residence permit renewal, though I think I meet the conditions. What can I do?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-101",
+        "pages": [
+          "F16162"
+        ],
+        "question_en": "My long-stay student visa got refused. How do I appeal?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-102",
+        "pages": [
+          "F16162"
+        ],
+        "question_en": "I applied for a French long-stay visa and the consulate just hasn't answered. When does no reply count as a refusal?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-103",
+        "pages": [
+          "F1765",
+          "F21921"
+        ],
+        "question_en": "How much money do I need to show per day of my stay to enter France for a short stay?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-104",
+        "pages": [
+          "F16146"
+        ],
+        "question_en": "How is the 90-day limit counted when I'm in the Schengen area as a tourist?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-105",
+        "pages": [
+          "F16146"
+        ],
+        "question_en": "I'm spending about the same time in France and another Schengen country on one trip. Which country's consulate do I apply to for the Schengen visa?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-106",
+        "pages": [
+          "F1453",
+          "F1765"
+        ],
+        "question_en": "I have a French student residence permit. Do I need a Schengen visa to visit another Schengen country?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-109",
+        "pages": [
+          "F16162"
+        ],
+        "question_en": "Can I switch from a working holiday visa to another residence permit, like 'vie privée et familiale' after a PACS?",
+        "reasons": []
+      },
+      {
+        "item_id": "visa-110",
+        "pages": [
+          "F16162",
+          "F39"
+        ],
+        "question_en": "My passport doesn't need a visa for short trips. Can I still stay in France for 7 months without one?",
+        "reasons": []
+      },
       {
         "item_id": "trav-101",
         "pages": [
@@ -720,6 +3085,22 @@
         "reasons": []
       },
       {
+        "item_id": "etu-103",
+        "pages": [
+          "F33072"
+        ],
+        "question_en": "If I take a gap year (césure) to do an internship, do I keep my student status?",
+        "reasons": []
+      },
+      {
+        "item_id": "etu-107",
+        "pages": [
+          "F2213"
+        ],
+        "question_en": "If I graduate from a French university, does that shorten how long I have to live in France before applying for citizenship?",
+        "reasons": []
+      },
+      {
         "item_id": "log-103",
         "pages": [
           "F1168"
@@ -730,9 +3111,18 @@
       {
         "item_id": "log-106",
         "pages": [
+          "F14128",
           "F31269"
         ],
         "question_en": "How long does my landlord have to give back my deposit, and what happens if they're late?",
+        "reasons": []
+      },
+      {
+        "item_id": "log-107",
+        "pages": [
+          "F33453"
+        ],
+        "question_en": "Agencies won't accept my parents as guarantors because they live abroad. Is there a free guarantee I can use instead as someone under 30?",
         "reasons": []
       },
       {
@@ -753,168 +3143,239 @@
         "reasons": []
       },
       {
+        "item_id": "log-110",
+        "pages": [
+          "F12006",
+          "F1280",
+          "F13132",
+          "F1563"
+        ],
+        "question_en": "I'm a non-EU student on a student titre de séjour doing an alternance (work-study). Can I get APL?",
+        "reasons": []
+      },
+      {
         "item_id": "arg-101",
         "pages": [
           "F2413"
         ],
         "question_en": "What documents do French banks ask for when a foreigner opens a bank account?",
         "reasons": []
+      },
+      {
+        "item_id": "arg-103",
+        "pages": [
+          "F1228"
+        ],
+        "question_en": "I'm a student with a part-time job. Is my salary taxed, and do I have to declare it?",
+        "reasons": []
+      },
+      {
+        "item_id": "arg-105",
+        "pages": [
+          "F1228"
+        ],
+        "question_en": "I'm doing a VIE (international volunteer programme). Do I have to declare the VIE allowance on a French tax return?",
+        "reasons": []
+      },
+      {
+        "item_id": "arg-106",
+        "pages": [
+          "F36401",
+          "F62"
+        ],
+        "question_en": "If I give up my flat and spend a few months abroad while still being paid by my French employer, do I stay a French tax resident?",
+        "reasons": []
+      },
+      {
+        "item_id": "arg-107",
+        "pages": [
+          "F42"
+        ],
+        "question_en": "I'm a student renting a flat. Do I have to pay taxe d'habitation?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-101",
+        "pages": [
+          "F12859",
+          "F675"
+        ],
+        "question_en": "I'm a non-EU international student. How do I sign up for French health insurance?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-102",
+        "pages": [
+          "F12859",
+          "F675"
+        ],
+        "question_en": "I'm an EU student in France. Is my EHIC enough to be covered, and what do I do if I don't have one?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-103",
+        "pages": [
+          "F265"
+        ],
+        "question_en": "How do I apply for my carte Vitale as a foreign student, and how long does it take to arrive?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-104",
+        "pages": [
+          "F13842"
+        ],
+        "question_en": "My residence permit is being renewed and all I have is the récépissé. Is that enough to prove to Assurance maladie that I'm legally resident?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-105",
+        "pages": [
+          "F10027"
+        ],
+        "question_en": "Can a foreign student get the Complémentaire santé solidaire (C2S)?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-106",
+        "pages": [
+          "F10027"
+        ],
+        "question_en": "What documents do I need to apply for the C2S as a foreign student who arrived recently?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-107",
+        "pages": [
+          "F12859",
+          "F675"
+        ],
+        "question_en": "Do I actually need a mutuelle (top-up health insurance) as a student in France, and what are my options?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-108",
+        "pages": [
+          "F17760"
+        ],
+        "question_en": "I'm on a short stay in France with my EHIC and the doctor made me pay. How do I get reimbursed?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-109",
+        "pages": [
+          "F34047"
+        ],
+        "question_en": "If I move to France without a job (following my partner), how long before I'm covered by French health insurance?",
+        "reasons": []
+      },
+      {
+        "item_id": "sante-110",
+        "pages": [
+          "F225",
+          "F675"
+        ],
+        "question_en": "I'm a foreign student born abroad with no social security number yet. Which body do I deal with to get one?",
+        "reasons": []
+      },
+      {
+        "item_id": "proc-101",
+        "pages": [
+          "F1460"
+        ],
+        "question_en": "Once I'm resident in France, how long do I have to swap my non-EU driving licence for a French one?",
+        "reasons": []
+      },
+      {
+        "item_id": "proc-102",
+        "pages": [
+          "F1460"
+        ],
+        "question_en": "My foreign licence exchange has been pending for months. Can I keep driving on my foreign licence meanwhile?",
+        "reasons": []
+      },
+      {
+        "item_id": "proc-104",
+        "pages": [
+          "F1460"
+        ],
+        "question_en": "To exchange my US driving licence for a French one, where do I apply, what documents do I need, and what does it cost?",
+        "reasons": []
+      },
+      {
+        "item_id": "proc-105",
+        "pages": [
+          "F1757"
+        ],
+        "question_en": "I live in France and lost my driving licence from another EU country. Can I just ask my home country for a duplicate?",
+        "reasons": []
+      },
+      {
+        "item_id": "proc-108",
+        "pages": [
+          "F16146"
+        ],
+        "question_en": "My Schengen visa for France got refused. How long do I have to appeal, and who do I appeal to?",
+        "reasons": []
       }
     ],
     "flagged": [
       {
-        "item_id": "sej-105",
+        "item_id": "trav-109",
         "pages": [
-          "F2231"
+          "F1228",
+          "F32131"
         ],
-        "question_en": "What happens if I submit my student residence permit renewal late?",
+        "question_en": "I did a 3-month internship in France and was paid an internship stipend (gratification). Do I owe income tax on it?",
         "reasons": [
-          "F2231 re-dated (official update)"
+          "F1228 changed and the item has no evidence quote to check"
         ]
       },
       {
-        "item_id": "sej-108",
+        "item_id": "trav-114",
         "pages": [
-          "F2231"
+          "F15898"
         ],
-        "question_en": "If I repeat a year at uni, can that block the renewal of my student titre de séjour?",
+        "question_en": "I'm an international student in France and I've landed a permanent job (CDI). How do I switch from a student permit to a salarié permit?",
         "reasons": [
-          "F2231 re-dated (official update)"
+          "F15898 re-dated (official update)"
         ]
       },
       {
-        "item_id": "sej-110",
+        "item_id": "arg-104",
         "pages": [
-          "F302"
+          "F1228",
+          "F32131"
         ],
-        "question_en": "How long is a 'visiteur' carte de séjour valid for, and can I keep renewing it?",
+        "question_en": "I did a paid internship in France. Do I have to declare my internship stipend for income tax?",
         "reasons": [
-          "F302 re-dated (official update)"
+          "F32131 changed and the item has no evidence quote to check"
         ]
       },
       {
-        "item_id": "visa-107",
+        "item_id": "proc-103",
         "pages": [
-          "F2231"
+          "F1459",
+          "F1460",
+          "F1757"
         ],
-        "question_en": "I'm in France on a tourist visa. Can I switch to a student residence permit here, without going home to get a student visa?",
+        "question_en": "I'm an international student with a student titre de séjour. Do I have to exchange my driving licence for a French one?",
         "reasons": [
-          "F2231 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "visa-108",
-        "pages": [
-          "F302"
-        ],
-        "question_en": "On a long-stay visitor visa, am I allowed to earn money from an activity in France, say as an auto-entrepreneur?",
-        "reasons": [
-          "F302 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "trav-107",
-        "pages": [
-          "F17312"
-        ],
-        "question_en": "I've been offered a 2-month unpaid internship at a French lab. Can I come on a short-stay visa instead of a long-stay one?",
-        "reasons": [
-          "F17312 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "trav-108",
-        "pages": [
-          "F17312"
-        ],
-        "question_en": "My internship in France has been extended past the end of my long-stay intern visa. What do I need to do to stay?",
-        "reasons": [
-          "F17312 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "trav-110",
-        "pages": [
-          "F17319"
-        ],
-        "question_en": "I finished my master's in France but have since left the country. Can I still get the post-study job-seeking / business-creation permit to come back and look for work?",
-        "reasons": [
-          "F17319 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "trav-111",
-        "pages": [
-          "F17319"
-        ],
-        "question_en": "For the post-graduation job-seeking / business-creation permit, do I apply for a residence card or a VLS-TS, and when?",
-        "reasons": [
-          "F17319 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "etu-102",
-        "pages": [
-          "F2231"
-        ],
-        "question_en": "If I switch to a different degree programme, could I lose my student residence permit?",
-        "reasons": [
-          "F2231 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "etu-104",
-        "pages": [
-          "F2231"
-        ],
-        "question_en": "I'm in France without a residence permit. Can I enrol at university and apply for a student residence permit from inside France?",
-        "reasons": [
-          "F2231 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "etu-105",
-        "pages": [
-          "F2231"
-        ],
-        "question_en": "I applied online to renew my student titre de séjour — do I get any proof of the application while I wait?",
-        "reasons": [
-          "F2231 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "etu-106",
-        "pages": [
-          "F2231"
-        ],
-        "question_en": "What do I need to meet to renew my residence permit and stay on student status?",
-        "reasons": [
-          "F2231 re-dated (official update)"
-        ]
-      },
-      {
-        "item_id": "arg-102",
-        "pages": [
-          "F2413",
-          "F2417"
-        ],
-        "question_en": "Banks keep turning me down for an account. Is there an official way to force a bank to open one for me?",
-        "reasons": [
-          "F2417: 2 of 3 evidence quotes no longer on the page"
+          "F1459 changed and the item has no evidence quote to check"
         ]
       }
     ],
     "eval_before": {
-      "en hit@1": 0.5,
-      "en recall@5": 0.754,
-      "fr hit@1": 0.515,
-      "fr recall@5": 0.811
-    },
-    "eval_after": {
       "en hit@1": 0.481,
       "en recall@5": 0.774,
       "fr hit@1": 0.5,
       "fr recall@5": 0.788
+    },
+    "eval_after": {
+      "en hit@1": 0.479,
+      "en recall@5": 0.786,
+      "fr hit@1": 0.521,
+      "fr recall@5": 0.802
     }
   }
 }
